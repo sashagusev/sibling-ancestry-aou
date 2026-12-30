@@ -1,0 +1,718 @@
+question,question_name,answers_used,share_with_two_or_more
+cdc_covid_19_25,"In the past month, to cope with social distancing and isolation, are you doing any of the following? Select all that apply.",14,0.8556
+diagnosedhealthcondition_circulatorycondition,Have you or anyone in your family ever been diagnosed with the following heart and blood conditions? Think only of the people you are related to by blood. Select all that apply.,15,0.7627
+mhqukb_45,"Please try to remember a period when you were in a ""high"" or ""irritable"" state and select all of the following that apply:",8,0.7475
+eds_follow_up_1,What do you think is the main reason(s) for these experiences? Select all that apply.,8,0.6973
+circulatorycondition_highbloodpressure_yes,"Including yourself, who in your family has had high blood pressure (hypertension)? Select all that apply.",6,0.6899
+diagnosedhealthcondition_othercondition,Have you or anyone in your family ever been diagnosed with the following conditions? Think only of the people you are related to by blood. Select all that apply.,11,0.6694
+diagnosedhealthcondition_mentalcondition,Have you or anyone in your family ever been diagnosed with the following mental health or substance use conditions? Think only of the people you are related to by blood. Select all that apply.,13,0.6414
+diagnosedhealthcondition_visioncondition,Have you or anyone in your family ever been diagnosed with the following hearing and eye conditions? Think only of the people you are related to by blood. Select all that apply.,11,0.6237
+otherhealthcondition_obesity_yes,"Including yourself, who in your family has had obesity? Select all that apply.",7,0.6193
+diagnosedhealthcondition_allergies_yes,"Including yourself, who in your family has had allergies? Select all that apply.",7,0.6005
+diagnosedhealthcondition_grandparentcirccondition,Diagnosed Health Condition: Grandparent Circulatory Condition,7,0.5884
+diagnosedhealthcondition_digestivecondition,Have you or anyone in your family ever been diagnosed with the following digestive conditions? Think only of the people you are related to by blood. Select all that apply.,15,0.5853
+sdoh_eds_follow_up_1,Discrimination: What do you think is the main reason for these experiences?,11,0.5816
+other_otherconditions,Other: Other Conditions,11,0.5801
+diagnosedhealthcondition_mothercirccondition,Diagnosed Health Condition: Mother Circulatory Condition,8,0.5434
+diagnosedhealthcondition_acne_yes,"Including yourself, who in your family has had acne? Select all that apply.",6,0.527
+diagnosedhealthcondition_cancercondition,Have you or anyone in your family ever been diagnosed with the following cancer conditions? Think only of the people you are related to by blood. Select all that apply.,18,0.5224
+diagnosedhealthcondition_skeletalmuscularcondition,"Have you or anyone in your family ever been diagnosed with the following bone, joint, and muscle conditions? Think only of the people you are related to by blood. Select all that apply.",11,0.5067
+diagnosedhealthcondition_siblingmentalcondition,Diagnosed Health Condition: Sibling Mental Condition,4,0.501
+circulatorycondition_highcholesterol_yes,"Including yourself, who in your family has had high cholesterol? Select all that apply.",5,0.5002
+visioncondition_nearsightedness_yes,"Including yourself, who in your family has had nearsightedness? Select all that apply.",7,0.4998
+diagnosedhealthcondition_fathercirccondition,Diagnosed Health Condition: Father Circulatory Condition,6,0.476
+mentalcondition_depression_yes,"Including yourself, who in your family has had depression? Select all that apply.",7,0.4669
+diagnosedhealthcondition_nervouscondition,Have you or anyone in your family ever been diagnosed with the following brain and nervous system conditions? Think only of the people you are related to by blood. Select all that apply.,14,0.4666
+mhqukb_31,During feelings of depression or loss of interest Did you try any of the following medications? (Select all that apply),6,0.4306
+diagnosedhealthcondition_grandparentvision,Diagnosed Health Condition: Grandparent Vision Condition,3,0.423
+endocrinecondition_type2diabetes_yes,"Including yourself, who in your family has had type 2 diabetes? Select all that apply.",5,0.4224
+skeletalmuscularcondition_osteoarthritis_yes,"Including yourself, who in your family has had osteoarthritis? Select all that apply.",5,0.417
+diagnosedhealthcondition_anemia_yes,"Including yourself, who in your family has had anemia? Select all that apply.",5,0.4137
+diagnosedhealthcondition_skincondition_yes,"Including yourself, who in your family has had skin condition(s) (e.g., eczema, psoriasis)? Select all that apply.",7,0.4124
+respiratorycondition_asthma_yes,"Including yourself, who in your family has had asthma? Select all that apply.",7,0.4009
+diagnosedhealthcondition_respiratorycondition,Have you or anyone in your family ever been diagnosed with the following lung conditions? Think only of the people you are related to by blood. Select all that apply.,4,0.4003
+cdc_covid_19_n_a6,What was your reason(s) for testing for COVID-19? Please select all that apply.,7,0.3992
+cdc_covid_19_18,"In the past month, how has the COVID-19 outbreak affected you? Please select all that apply.",9,0.3955
+digestivecondition_acidreflux_yes,"Including yourself, who in your family has had acid reflux? Select all that apply.",7,0.393
+mentalcondition_anxietypanic_yes,"Including yourself, who in your family has had anxiety reaction/panic disorder? Select all that apply.",7,0.3865
+visioncondition_farsightedness_yes,"Including yourself, who in your family has had farsightedness? Select all that apply.",7,0.3839
+dmfs_29,What factors might make you less likely to get the vaccine? Please select all that apply.,3,0.3752
+visioncondition_cataracts_yes,"Including yourself, who in your family has had cataracts? Select all that apply.",5,0.3732
+nervouscondition_migraineheadaches_yes,"Including yourself, who in your family has had migraine headaches? Select all that apply.",7,0.368
+mentalcondition_alcoholuse_yes,"Including yourself, who in your family has had alcohol use disorder? Select all that apply.",5,0.3634
+diagnosedhealthcondition_daughtermentalcondition,Diagnosed Health Condition: Daughter Mental Condition,2,0.361
+digestivecondition_hemorrhoids_yes,"Including yourself, who in your family has had hemorrhoids? Select all that apply.",5,0.3608
+circulatory_circulatoryconditions,Circulatory: Circulatory Conditions,7,0.3525
+msds_9,"Thinking about your current social habits, in the last 5 days: I have stayed home all day (aside from time spent outdoors, but never closer than 6 feet from people who are not from my home).",4,0.35
+diagnosedhealthcondition_endocrinecondition,Have you or anyone in your family ever been diagnosed with the following hormone and endocrine conditions? Think only of the people you are related to by blood. Select all that apply.,8,0.349
+hearingvision_hearingvisionconditions,Hearing Vision: Hearing Vision Conditions,10,0.3431
+endocrinecondition_prediabetes_yes,"Including yourself, who in your family has had prediabetes? Select all that apply.",5,0.3296
+circulatorycondition_coronaryarteryheartdisease_y,"Including yourself, who in your family has had coronary artery/coronary heart disease? Select all that apply.",5,0.3275
+otherhealthcondition_fibroids_yes,"Including yourself, who in your family has had fibroids? Select all that apply.",3,0.3253
+mhqukb_32,"Did you ever try talking therapies for these problems, or other structured activities you regard as therapeutic? Include only those you attended more than once.",2,0.3253
+digestivecondition_colonpolyps_yes,"Including yourself, who in your family has had colon polyps? Select all that apply.",5,0.3245
+visioncondition_astigmatism_yes,"Including yourself, who in your family has had astigmatism? Select all that apply.",6,0.3241
+diagnosedhealthcondition_mothervisioncondition,Diagnosed Health Condition: Mother Vision Condition,4,0.3179
+skeletalmuscularcondition_otherarthritis_yes,"Including yourself, who in your family has had other arthritis? Select all that apply.",4,0.3149
+diagnosedhealthcondition_siblingcirccondition,Diagnosed Health Condition: Sibling Circulatory Condition,2,0.3147
+basics_11a,Are you currently covered by any of the following types of health insurance or health care plans? Select all that apply.,6,0.3142
+cdc_covid_19_26,"In the past month, have the following behaviors increased in your household? Select all that apply.",4,0.3046
+cdc_covid_19_21,"In the past month, have recommendations for socially distancing caused stress for you?",4,0.2985
+skeletalmuscularcondition_rheumatoidarthritis_yes,"Including yourself, who in your family has had rheumatoid arthritis (RA)? Select all that apply.",5,0.2882
+diagnosedhealthcondition_obesity_yes,Who in your family has had obesity? Select all that apply.,2,0.2669
+diagnosedhealthcondition_mothermentalcondition,Diagnosed Health Condition: Mother Mental Condition,2,0.2662
+msds_16,"Thinking about these activities in the last 5 days, my social interaction with people outside my home was.",5,0.262
+ipaq_7,"During the last 7 days, how much time did you spend sitting on a weekday? Please select below to enter the amount of time in minutes OR hours.",3,0.261
+circulatorycondition_heartattack_yes,"Including yourself, who in your family has had a heart attack? Select all that apply.",5,0.2585
+infectiousdiseases_infectiousdiseasecondition,Have you ever been diagnosed with the following conditions? Select all that apply.,10,0.2569
+mentalcondition_druguse_yes,"Including yourself, who in your family has had a drug use disorder? Select all that apply.",4,0.2556
+cdc_covid_xx_symptom_dose3,"Since receiving 3rd dose of COVID-19 vaccine, have you experienced any of the following adverse reactions related to the vaccine? Please select all that apply.",7,0.2547
+mhqukb_30,During feelings of depression or loss of interest Did you ever try the following for these problems? (Select all that apply),3,0.2531
+endocrinecondition_type1diabetes_yes,"Including yourself, who in your family has had type 1 diabetes? Select all that apply.",4,0.2487
+ies_r_6_2,"In the past 7 days, I felt watchful or on-guard.",5,0.2475
+nervouscondition_insomnia_yes,"Including yourself, who in your family has had insomnia? Select all that apply.",3,0.2473
+cdc_covid_xx_symptom_seconddose,"Since receiving your second COVID-19 vaccine, have you experienced any of the following adverse reactions? Please select all that apply.",8,0.2462
+gad_7_1,"In the past 2 weeks, how often have you been bothered by the following problem? Feeling nervous, anxious, or on edge.",4,0.245
+ies_r_6_3,"In the past 7 days, other things kept making me think about COVID-19.",5,0.2447
+nervouscondition_memoryloss_yes,"Including yourself, who in your family has had memory loss or impairment? Select all that apply.",4,0.2442
+recreationaldruguse_whichdrugsused,Recreational Drug Use: Which Drugs Used,10,0.2429
+msds_15,"Thinking about your current social habits, in the last 5 days: I have been in close contact with someone who is in a risk group for COVID-19. This includes someone inside or outside of your household.",4,0.2381
+respiratorycondition_sleepapnea_yes,"Including yourself, who in your family has had sleep apnea? Select all that apply.",5,0.2358
+mentalcondition_adhd_yes,"Including yourself, who in your family has had attention-deficit/hyperactivity disorder (ADHD)? Select all that apply.",4,0.2305
+digestive_digestivesystemconditions,Digestive: Digestive System Conditions,10,0.2284
+skeletalmuscularcondition_spinemusclebone_yes,"Including yourself, who in your family has had spine, muscle, or bone disorders (non-cancer)? Select all that apply.",3,0.2282
+cdc_covid_19_23,"In the past month, have you experienced the following as a result of COVID-19? Select all that apply.",4,0.2278
+diagnosedhealthcondition_vitaminddeficiency_yes,"Including yourself, who in your family has had vitamin D deficiency? Select all that apply.",3,0.2254
+phq_9_1,"In the past 2 weeks, how often have you been bothered by little interest or pleasure in doing things.",4,0.2226
+circulatorycondition_congestiveheartfailure_yes,"Including yourself, who in your family has had congestive heart failure? Select all that apply.",4,0.2196
+gad_7_2,"In the past 2 weeks, how often have you been bothered by the following problem? Not being able to stop or control worrying.",4,0.2169
+cdc_covid_xx_symptom,"Since receiving your first COVID-19 vaccine, have you experienced any of the following adverse reactions? Please select all that apply.",7,0.2163
+digestivecondition_gallstones_yes,"Including yourself, who in your family has had gall stones? Select all that apply.",5,0.2102
+diagnosedhealthcondition_siblingotherhlthcondition,Diagnosed Health Condition: Sibling Other Health Condition,2,0.2086
+skeletalmuscularcondition_carpaltunnel_yes,"Including yourself, who in your family has had carpal tunnel syndrome? Select all that apply.",3,0.2083
+cpss_3,"In the last month, how often have you felt nervous and ""stressed""?",5,0.2079
+visioncondition_glaucoma_yes,"Including yourself, who in your family has had glaucoma? Select all that apply.",4,0.2061
+dmfs_xx_1,"When a COVID-19 vaccine is available to you, how likely are you to get vaccinated?",5,0.2056
+cdc_covid_19_9_xx25,Were you tested for COVID-19 in the past month?,2,0.2047
+lot_r_1,"Choose the answer that best describes how you felt in the past month. In uncertain times, I usually expect the best.",5,0.2046
+cpss_9,"In the last month, how often have you been angered because of things that were outside of your control?",4,0.2045
+ies_r_6_5,"In the past 7 days, I tried not to think about COVID-19.",4,0.2043
+circulatorycondition_stroke_yes,"Including yourself, who in your family has had a stroke? Select all that apply.",4,0.2038
+mos_ss_17,Choose the answer that best describes how often you can find this kind of support in the past month. Someone to do things with to help you get your mind off things.,5,0.2035
+skeletalmuscular_skeletalmuscularconditions,Skeletal Muscular: Skeletal Muscular Conditions,11,0.2026
+respiratorycondition_chroniclungdisease_yes,"Including yourself, who in your family has had chronic lung disease (COPD, emphysema, or bronchitis)? Select all that apply.",5,0.201
+cpss_4,"In the last month, how often have you felt confident about your ability to handle your personal problems?",5,0.2008
+mentalhealth_mentalhealthcondition,Mental Health: Mental Health Condition,7,0.2004
+phq_9_2,"In the past 2 weeks, how often have you been bothered by feeling down, depressed, or hopeless.",4,0.199
+mentalcondition_ptsd_yes,"Including yourself, who in your family has had post-traumatic stress disorder (PTSD)? Select all that apply.",3,0.1989
+msds_10,"Thinking about your current social habits, in the last 5 days: I have gone to my workplace or volunteer site that is outside my home.",4,0.1987
+visioncondition_dryeyes_yes,"Including yourself, who in your family has had dry eyes? Select all that apply.",3,0.1985
+ucla_ls8_18,Choose the answer that is true for you in the past month. People are around me but not with me.,4,0.1984
+nhs_covid_fhc17b,Who do you know who has died? Check all that apply.,2,0.1971
+cpss_1,"In the last month, how often have you been upset because of something that happened unexpectedly?",4,0.197
+skeletalmuscularcondition_osteoporosis_yes,"Including yourself, who in your family has had osteoporosis? Select all that apply.",4,0.1955
+msds_12,"Thinking about your current social habits, in the last 5 days: I have attended social gatherings outside my home of LESS than 10 people.",3,0.1949
+ies_r_6_1,"In the past 7 days, I thought about COVID-19 when I didn't mean to.",4,0.1949
+endocrinecondition_hypothyroidism_yes,"Including yourself, who in your family has had hypothyroidism? Select all that apply.",4,0.1945
+circulatorycondition_atrialfibrilation_yes,"Including yourself, who in your family has had atrial fibrillation (or a-fib) or atrial flutter (or a-flutter)? Select all that apply.",5,0.1918
+msds_13,"Thinking about your current social habits, in the last 5 days: I have gone on shopping trips or outings that were ""just for fun"".",3,0.1911
+copect_17,"Have you EVER been near someone that you know, or suspect, had COVID-19 (such as co-workers, family members, or others)? Select all that apply.",3,0.1897
+brcs_4,Please select the response that best reflects your behavior in the past month. I actively look for ways to replace the losses I encounter in life.,4,0.1887
+cpss_2,"In the last month, how often have you felt that you were unable to control the important things in your life?",4,0.1877
+mos_ss_1,Choose the answer that best describes how often you can find this kind of support in the past month. Someone to help you if you were confined to bed.,5,0.1852
+mos_ss_7,Choose the answer that best describes how often you can find this kind of support in the past month. Someone who understands your problems.,4,0.1849
+mos_ss_13,Choose the answer that best describes how often you can find this kind of support in the past month. Someone to confide in or talk to about yourself or your problems.,4,0.1845
+brcs_2,"Please select the response that best reflects your behavior in the past month. Regardless of what happens to me, I believe I can control my reaction to it.",4,0.1833
+dmfs_27,Did you receive the flu vaccination in the past month?,2,0.1827
+ucla_ls8_14,Choose the answer that is true for you in the past month. I feel isolated from others.,4,0.1824
+mos_ss_6,Choose the answer that best describes how often you can find this kind of support in the past month. Someone to turn to for suggestions about how to deal with a personal problem.,4,0.1823
+basics_12,What is your current employment status? Select all that apply.,7,0.1814
+brcs_1,Please select the response that best reflects your behavior in the past month. I look for creative ways to alter difficult situations.,4,0.1814
+digestivecondition_diverticulitis_yes,"Including yourself, who in your family has had diverticulitis/diverticulosis? Select all that apply.",5,0.181
+cpss_6,"In the last month, how often have you found that you could not cope with all the things that you had to do?",4,0.1802
+mos_ss_5,Choose the answer that best describes how often you can find this kind of support in the past month. Someone to have a good time with.,4,0.1797
+mos_ss_4,Choose the answer that best describes how often you can find this kind of support in the past month. Someone to help with daily chores if you were sick.,5,0.1796
+cpss_7,"In the last month, how often have you been able to control irritations in your life?",4,0.1795
+cpss_5,"In the last month, how often have you felt that things were going your way?",4,0.1784
+cpss_8,"In the last month, how often have you felt that you were on top of things?",4,0.1778
+ies_r_6_4,"In the past 7 days, I was aware that I still had a lot of feelings about COVID-19, but I didn't deal with them.",4,0.1772
+ucla_ls8_3,Choose the answer that is true for you in the past month. There is no one I can turn to.,4,0.1742
+mos_ss_2,Choose the answer that best describes how often you can find this kind of support in the past month. Someone to take you to the doctor if you needed it.,5,0.174
+mos_ss_8,Choose the answer that best describes how often you can find this kind of support in the past month. Someone to love and make you feel wanted.,5,0.1739
+cpss_10,"In the last month, how often have you felt difficulties were piling up so high that you could not overcome them?",4,0.1738
+ucla_ls8_2,Choose the answer that is true for you in the past month. I lack companionship.,4,0.1732
+ucla_ls8_17,Choose the answer that is true for you in the past month. I am unhappy being so withdrawn.,4,0.1717
+phq_9_3,"In the past 2 weeks, how often have you been bothered by trouble falling or staying asleep, or sleeping too much.",4,0.1712
+ucla_ls8_11,Choose the answer that is true for you in the past month. I feel left out.,4,0.1683
+ukmh_j3,Choose the answer that best describes how you felt in the past month. To what extent do you feel your life to be meaningful?,4,0.1678
+healthinsurance_healthinsurancetype,Health Insurance: Health Insurance Type,3,0.1676
+phq_9_4,"In the past 2 weeks, how often have you been bothered by feeling tired or having little energy.",4,0.1665
+mos_ss_3,Choose the answer that best describes how often you can find this kind of support in the past month. Someone to prepare your meals if you were unable to do it yourself.,5,0.1663
+otherhealthcondition_endometriosis_yes,"Including yourself, who in your family has had endometriosis? Select all that apply.",3,0.1648
+visioncondition_hearingloss_yes,"Including yourself, who in your family has had severe hearing loss or partial deafness in one or both ears? Select all that apply.",5,0.1639
+digestivecondition_hernia_yes,"Including yourself, who in your family has had a hernia? Select all that apply.",4,0.1618
+diagnosedhealthcondition_grandparentmental,Diagnosed Health Condition: Grandparent Mental Condition,2,0.1613
+nervouscondition_neuropathy_yes,"Including yourself, who in your family has had neuropathy? Select all that apply.",3,0.1605
+msds_18,"Now, thinking about the COVID-19 recommendations and mandates...How often in the past month are you doing the recommended pandemic hygiene?",3,0.1601
+phq_9_5,"In the past 2 weeks, how often have you been bothered by poor appetite or overeating.",4,0.1569
+ies_r_6_6,"In the past 7 days, I had trouble concentrating.",4,0.1557
+diagnosedhealthcondition_grandparentskelmusc,Diagnosed Health Condition: Grandparent Skeletal Muscular Condition,3,0.1553
+mentalcondition_bipolar_yes,"Including yourself, who in your family has had bipolar disorder? Select all that apply.",3,0.1545
+gad_7_4,"In the past 2 weeks, how often have you been bothered by the following problem? Trouble relaxing.",4,0.1527
+endocrinecondition_hyperthyroidism_yes,"Including yourself, who in your family has had hyperthyroidism? Select all that apply.",3,0.149
+gad_7_3,"In the past 2 weeks, how often have you been bothered by the following problem? Worrying too much about different things.",4,0.1489
+brcs_3,Please select the response that best reflects your behavior in the past month. I believe I can grow in positive ways by dealing with difficult situations.,3,0.1481
+diagnosedhealthcondition_fathermentalcondition,Diagnosed Health Condition: Father Mental Condition,2,0.1469
+skeletalmuscularcondition_gout_yes,"Including yourself, who in your family has had gout? Select all that apply.",4,0.1461
+diagnosedhealthcondition_kidneycondition,Have you or anyone in your family ever been diagnosed with the following kidney conditions? Think only of the people you are related to by blood. Select all that apply.,5,0.1436
+healthinsurance_insurancetypeupdate,Health Insurance: Insurance Type Update,7,0.1413
+diagnosedhealthcondition_motherotherhealth,Diagnosed Health Condition: Mother Other Health Condition,2,0.1412
+eds_1,"In your day-to-day life, how often did this happen to you during the past month? You are treated with less courtesy than other people are.",3,0.1397
+ahc_2,Think about the place you live. Do you have problems with any of the following? Select all that apply.,8,0.1392
+skeletalmuscularcondition_fibromyalgia_yes,"Including yourself, who in your family has had fibromyalgia? Select all that apply.",3,0.1372
+digestivecondition_irritablebowelsyndrome_yes,"Including yourself, who in your family has had irritable bowel syndrome (IBS)? Select all that apply.",3,0.1348
+kidneycondition_kidneystones_yes,"Including yourself, who in your family has had kidney stones? Select all that apply.",4,0.1346
+diagnosedhealthcondition_motherskelmusccondition,Diagnosed Health Condition: Mother Skeletal Muscular Condition,3,0.1335
+eds_2,"In your day-to-day life, how often did this happen to you during the past month? You are treated with less respect than other people are.",3,0.1307
+ipaq_3,"Think about all the moderate activities that you did in the last 7 days. During the last 7 days, did you do moderate physical activity like carrying light loads, bicycling at a regular pace, or doubles tennis?",2,0.1305
+skeletalmuscularcondition_otherbonejointmuscle_yes,"Including yourself, who in your family has had other bone, joint, or muscle condition(s)? Select all that apply.",2,0.1273
+diagnosedhealthcondition_motherdigestivecondition,Diagnosed Health Condition: Mother Digestive Condition,2,0.1258
+ucla_ls8_15,Choose the answer that is true for you in the past month. I can find companionship when I want it.,3,0.1248
+audit_c_1,In the past month: How often do you have a drink containing alcohol?,5,0.124
+cancercondition_breastcancer_yes,"Including yourself, who in your family has had breast cancer? Select all that apply.",4,0.1218
+gad_7_6,"In the past 2 weeks, how often have you been bothered by the following problem? Becoming easily annoyed or irritable.",3,0.1191
+ucla_ls8_9,Choose the answer that is true for you in the past month. I am an outgoing person.,3,0.1179
+ukmh_j1,"Choose the answer that best describes how you felt in the past month. In general, how happy are you?",3,0.1155
+nervouscondition_dementia_yes,"Including yourself, who in your family has had dementia (includes Alzheimer's, vascular, etc.)? Select all that apply.",3,0.115
+cdc_covid_19_n_a,How were you tested? Select all that apply.,2,0.1144
+digestivecondition_pepticulcers_yes,"Including yourself, who in your family has had peptic (stomach) ulcers? Select all that apply.",3,0.1129
+copect_40_xx15,Do you think you have had COVID-19?,3,0.111
+diagnosedhealthcondition_grandparentcancer,Diagnosed Health Condition: Grandparent Cancer Condition,5,0.1095
+gad_7_7,"In the past 2 weeks, how often have you been bothered by the following problem? Feeling afraid as if something awful might happen.",3,0.1091
+nhs_covid_fhc17a,Do you personally know someone who has died of COVID-19?,2,0.1063
+circulatorycondition_transientischemicattack_yes,"Including yourself, who in your family has had transient ischemic attacks (TIAs or mini-strokes)? Select all that apply.",3,0.1049
+phq_9_7,"In the past 2 weeks, how often have you been bothered by trouble concentrating on things, such as reading the newspaper or watching television.",3,0.1036
+ipaq_1,"During the last 7 days, did you do vigorous physical activities like heavy lifting, digging, aerobics, or fast bicycling?",2,0.1016
+msds_11,"Thinking about your current social habits, in the last 5 days: I have attended social gatherings outside my home of MORE than 10 people.",2,0.0998
+gad_7_5,"In the past 2 weeks, how often have you been bothered by the following problem? Being so restless that it's hard to sit still.",3,0.0995
+nervoussystem_nervoussystemcondition,Nervous System: Nervous System Condition,8,0.0955
+eds_7,"In your day-to-day life, how often did this happen to you during the past month? People act as if they're better than you are.",2,0.0935
+ipaq_5,"Think about the time you spent walking in the last 7 days. During the last 7 days, did you walk for at least 10 minutes at a time?",2,0.0924
+eds_3,"In your day-to-day life, how often did this happen to you during the past month? You receive poorer service than other people at restaurants or stores.",2,0.091
+nervouscondition_concussion_yes,"Including yourself, who in your family has had concussion or loss of consciousness? Select all that apply.",2,0.0882
+respiratory_respiratoryconditions,Respiratory: Respiratory Conditions,4,0.0849
+cancercondition_prostatecancer_yes,"Including yourself, who in your family has had prostate cancer? Select all that apply.",3,0.0824
+phq_9_6,"In the past 2 weeks, how often have you been bothered by feeling bad about yourself or that you are a failure or have let yourself or your family down.",3,0.0824
+eds_4,"In your day-to-day life, how often did this happen to you during the past month? People act as if they think you are not smart.",2,0.0805
+otherhealthcondition_enlargedprostate_yes,"Including yourself, who in your family has had an enlarged prostate? Select all that apply.",2,0.0788
+diagnosedhealthcondition_fathervisioncondition,Diagnosed Health Condition: Father Vision Condition,2,0.0772
+copect_63_xx20,What medical care did you receive? Please select all that apply.,3,0.0754
+nervouscondition_restlesslegssyndrome_yes,"Including yourself, who in your family has had restless leg syndrome? Select all that apply.",2,0.0744
+eds_5,"In your day-to-day life, how often did this happen to you during the past month? People act as if they are afraid of you.",2,0.0729
+employment_employmentstatus,Employment: Employment Status,8,0.0708
+visioncondition_maculardegeneration_yes,"Including yourself, who in your family has had macular degeneration? Select all that apply.",3,0.0707
+visioncondition_tinnitus_yes,"Including yourself, who in your family has had tinnitus? Select all that apply.",3,0.0678
+copect_50_xx17,"In the past month: Did someone in your home smoke tobacco/nicotine (including cigarettes, cigar, cigarillos, pipes, hookah) every day, some days, or not at all?",3,0.0678
+diagnosedhealthcondition_mothernervouscondition,Diagnosed Health Condition: Mother Nervous Condition,2,0.059
+cancercondition_skincancer_yes,"Including yourself, who in your family has had skin cancer? Select all that apply.",5,0.0531
+cdc_covid_19_7_xx22,"In the past month, have you been sick for more than one day with a new illness related to COVID-19 or flu-like symptoms?",2,0.0514
+circulatorycondition_suddendeath_yes,Who in your family has had sudden death? Select all that apply.,2,0.0512
+copect_50_xx18,"In the past month: Did you smoke tobacco/nicotine (including cigarettes, cigar, cigarillos, pipes, hookah) every day, some days, or not at all?",2,0.0479
+eds_8,"In your day-to-day life, how often did this happen to you during the past month? You are called names or insulted.",2,0.0471
+cdc_covid_xx_dose3,Did you receive an additional dose of the COVID-19 vaccination? This includes boosters or 3 full doses of the COVID-19 vaccine.,2,0.0464
+cancercondition_lungcancer_yes,"Including yourself, who in your family has had lung cancer? Select all that apply.",3,0.0416
+diagnosedhealthcondition_motherendocrinecondition,Diagnosed Health Condition: Mother Endocrine Condition,2,0.0412
+phq_9_8,"In the past 2 weeks, how often have you been bothered by moving or speaking so slowly that other people could have noticed? or the opposite - being so fidgety or restless that you have been moving around a lot more than usual.",2,0.0407
+cancercondition_colonrectalcancer_yes,"Including yourself, who in your family has had colon cancer/rectal cancer? Select all that apply.",3,0.0397
+dmfs_28,Do you plan to get the flu vaccine this season?,3,0.039
+endocrine_endocrineconditions,Endocrine: Endocrine Conditions,5,0.0382
+tsu_ds5_13_xx,"In the past month, have you used any of the following drugs? Select all that apply.",3,0.036
+circulatorycondition_heartvalvedisease_yes,"Including yourself, who in your family has had heart valve disease? Select all that apply.",2,0.0354
+msds_10_a,"Thinking about your current social habits, in the last 5 days: I have gone to my workplace or volunteer site that is outside my home. How often did you wear a face mask or face covering?",2,0.0346
+c19corset_59,"If you know it, what is your blood group?",4,0.0334
+rand_alp_csq_1,"Do you have a child(ren) that are currently enrolled in childcare centers, schools, or colleges?",2,0.0318
+msds_12_a,"Thinking about your current social habits, in the last 5 days: I have attended social gatherings outside my home of LESS than 10 people. How often did you wear a face mask or face covering?",2,0.0311
+phq_9_9,"In the past 2 weeks, how often have you been bothered by thoughts that you would be better off dead or of hurting yourself in some way.",2,0.0307
+audit_c_2,In the past month: How many standard drinks containing alcohol do you have on a typical day?,2,0.0266
+nervouscondition_epilepsyseizure_yes,"Including yourself, who in your family has had epilepsy or seizure? Select all that apply.",2,0.024
+cdc_covid_19_n_a3,Did you have difficulty with the following aspects of getting a test for COVID-19? Please select all that apply.,2,0.0218
+cancercondition_cervicalcancer_yes,"Including yourself, who in your family has had cervical cancer? Select all that apply.",2,0.0173
+copect_58,"Do you regularly take immunosuppressant medications (including steroids, methotrexate, biologic agents)?",2,0.0155
+cdc_covid_xx_firstdose,Did you receive the first dose of the COVID-19 vaccination?,2,0.0118
+diagnosedhealthcondition_fathercancercondition,Diagnosed Health Condition: Father Cancer Condition,2,0.0043
+diagnosedhealthcondition_mothercancercondition,Diagnosed Health Condition: Mother Cancer Condition,2,0.0039
+thebasics_sexualorientation,The Basics: Sexual Orientation,5,0.0022
+protocol-modifications-waist-circumference,Waist circumference protocol modifications,3,0.0016
+protocol-modifications-blood-pressure,Blood pressure protocol modifications,3,0.0016
+basics_8,What is your current marital status?,3,0.0012
+protocol-modifications-hip-circumference,Hip circumference protocol modifications,3,0.0006
+cancer_cancerconditions,Cancer: Cancer Conditions,3,0.0004
+skeletalmuscular_howoldwereyouosteoporosis,About how old were you when you were first told you had osteoporosis?,2,0.0
+nervoussystem_rxmedsforneuropathy,Are you currently prescribed medications and/or receiving treatment for neuropathy?,2,0.0
+nervoussystem_rxmedsformigraine,Are you currently prescribed medications and/or receiving treatment for migraine headaches?,2,0.0
+nervoussystem_rxmedsforinsomnia,Are you currently prescribed medications and/or receiving treatment for insomnia?,2,0.0
+nervoussystem_rxmedsforchronicfatigue,Are you currently prescribed medications and/or receiving treatment for chronic fatigue?,2,0.0
+nervoussystem_restlesslegcurrently,Are you still seeing a doctor or health care provider for restless leg syndrome?,2,0.0
+nervoussystem_neuropathycurrently,Are you still seeing a doctor or health care provider for neuropathy?,2,0.0
+skeletalmuscular_osteoporosiscurrently,Are you still seeing a doctor or health care provider for osteoporosis?,2,0.0
+nervoussystem_migrainecurrently,Are you still seeing a doctor or health care provider for migraine headaches?,2,0.0
+nervoussystem_memorylosscurrently,Are you still seeing a doctor or health care provider for memory loss or impairment?,2,0.0
+nervoussystem_insomniacurrently,Are you still seeing a doctor or health care provider for insomnia?,2,0.0
+nervoussystem_howoldwereyoumigraine,About how old were you when you were first told you had migraine headaches?,3,0.0
+nervoussystem_howoldwereyouinsomnia,About how old were you when you were first told you had insomnia?,2,0.0
+skeletalmuscular_otherarthritiscurrently,Are you still seeing a doctor or health care provider for other arthritis?,2,0.0
+skeletalmuscular_otherconditioncurrently,"Are you still seeing a doctor or health care provider for other bone, joint, or muscle condition(s)?",2,0.0
+skeletalmuscular_rheumatoidarthritiscurrently,Are you still seeing a doctor or health care provider for rheumatoid arthritis (RA)?,2,0.0
+nervoussystem_howoldwereyouconcussion,About how old were you when you were first told you had concussion or loss of consciousness?,3,0.0
+nervoussystem_chronicfatiguecurrently,Are you still seeing a doctor or health care provider for chronic fatigue?,2,0.0
+skeletalmuscular_rxmedsforcarpaltunnel,Are you currently prescribed medications and/or receiving treatment for carpal tunnel syndrome?,2,0.0
+skeletalmuscular_rxmedsforfibromyalgia,Are you currently prescribed medications and/or receiving treatment for fibromyalgia?,2,0.0
+skeletalmuscular_rxmedsforfracturedbrokenbone,Are you currently prescribed medications and/or receiving treatment for fractured/broken bones?,2,0.0
+ace_3,"During your first 18 years of life, did you live with anyone who used illegal street drugs or who abused prescription medications?",2,0.0
+skeletalmuscular_osteoarthritiscurrently,Are you still seeing a doctor or health care provider for osteoarthritis?,2,0.0
+other_rxmedsforvitaminbdeficiency,Are you currently prescribed medications and/or receiving treatment for vitamin B deficiency?,2,0.0
+other_rxmedsforskincondition,"Are you currently prescribed medications and/or receiving treatment for a skin condition(s) (e.g., eczema, psoriasis)?",2,0.0
+other_rxmedsforotherdiagnosis,Are you currently prescribed medications and/or receiving treatment for other condition(s)?,2,0.0
+other_rxmedsforobesity,Are you currently prescribed medications and/or receiving treatment for obesity?,2,0.0
+other_rxmedsforenlargedprostate,Are you currently prescribed medications and/or receiving treatment for an enlarged prostate?,2,0.0
+other_rxmedsforallergies,Are you currently prescribed medications and/or receiving treatment for allergies?,2,0.0
+other_rxmedsforacne,Are you currently prescribed medications and/or receiving treatment for acne?,2,0.0
+other_pcoscurrently,Are you still seeing a doctor or health care provider for polycystic ovarian syndrome?,2,0.0
+other_obesitycurrently,Are you still seeing a doctor or health care provider for obesity?,2,0.0
+other_howoldwereyouvitaminddeficiency,About how old were you when you were first told you had vitamin D deficiency?,2,0.0
+other_howoldwereyouskincondition,"About how old were you when you were first told you had a skin condition(s) (e.g., eczema, psoriasis)?",3,0.0
+other_howoldwereyouobesity,About how old were you when you were first told you had obesity?,3,0.0
+skeletalmuscular_rxmedsforgout,Are you currently prescribed medications and/or receiving treatment for gout?,2,0.0
+other_howoldwereyouallergies,About how old were you when you were first told you had allergies?,3,0.0
+other_howoldwereyouacne,About how old were you when you were first told you had acne?,2,0.0
+other_fibroidscurrently,Are you still seeing a doctor or health care provider for fibroids?,2,0.0
+other_enlargedprostatecurrently,Are you still seeing a doctor or health care provider for an enlarged prostate?,2,0.0
+other_allergiescurrently,Are you still seeing a doctor or health care provider for allergies?,2,0.0
+other_acnecurrently,Are you still seeing a doctor or health care provider for acne?,2,0.0
+nhs_xx,How often do you go to religious meetings or services?,6,0.0
+skeletalmuscular_fracturedbrokenbonecurrently,Are you still seeing a doctor or health care provider for fractured/broken bones?,2,0.0
+skeletalmuscular_goutcurrently,Are you still seeing a doctor or health care provider for gout?,2,0.0
+nervoussystem_rxmedsforrestlessleg,Are you currently prescribed medications and/or receiving treatment for restless leg syndrome?,2,0.0
+skeletalmuscular_howoldwereyoufracturedbrokenbone,About how old were you when you were first told you had fractured/broken bones?,2,0.0
+skeletalmuscular_howoldwereyouosteoarthritis,About how old were you when you were first told you had osteoarthritis?,2,0.0
+other_howoldwereyouenlargedprostate,About how old were you when you were first told you had an enlarged prostate?,2,0.0
+ace_2,"During your first 18 years of life, did you live with anyone who was a problem drinker or alcoholic?",2,0.0
+ace_7,"Before age 18, how often did a parent or adult in your home ever hit, beat, kick, or physically hurt you in any way? Do not include spanking. Would you say",3,0.0
+activeduty_avtivedutyservestatus,Active Duty: Active Duty Serve Status,2,0.0
+alcohol_6ormoredrinksoccurence,Alcohol: 6 or More Drinks Occurrence,5,0.0
+alcohol_alcoholparticipant,Alcohol: Alcohol Participant,2,0.0
+alcohol_averagedailydrinkcount,Alcohol: Average Daily Drink Count,5,0.0
+alcohol_drinkfrequencypastyear,Alcohol: Drink Frequency Past Year,5,0.0
+asrs_1,"During the past 6 months How often do you have trouble wrapping up the final details of a project, once the challenging parts have been done?",5,0.0
+mhqukb_9,How often did you feel this way?,3,0.0
+mhqukb_8,How much of the day did these feelings usually last?,4,0.0
+mhqukb_7,Did this worst period start within two months of the death of someone close to you or after a stressful or traumatic event in your life?,2,0.0
+nds_8,How much you agree or disagree that there is a lot of crime in your neighborhood?,4,0.0
+mhqukb_58,To what extent do you feel your life to be meaningful?,4,0.0
+mhqukb_57,"In general, how happy are you?",4,0.0
+mhqukb_55,"Did you ever talk to a health professional about any of these experiences (such as seeing a vision, hearing a voice, believing that something strange was trying to communicate with you)?",2,0.0
+mhqukb_5,"Have you ever had a time in your life when you felt sad, blue, or depressed for two weeks or more in a row?",2,0.0
+mhqukb_49,Did you ever see something that wasn't really there that other people could not see? Please do not include any times when you were dreaming or half-asleep or under the influence of alcohol or drugs.,2,0.0
+mhqukb_47,"How much of a problem have these ""high"" or ""irritable"" periods caused you?",2,0.0
+mhqukb_46,"What is the longest time that these ""high"" or ""irritable"" periods have lasted?",3,0.0
+mhqukb_44,Have you ever had a period of time when you were so irritable that you found yourself shouting at people or starting fights or arguments?,2,0.0
+mhqukb_43,"Have you ever had a period of time when you were feeling so good, ""high, ""excited, or ""hyper"" that other people thought you were not your normal self or you were so ""hyper"" that you got into trouble?",2,0.0
+mhqukb_42,"In your life, have you ever been involved in combat or exposed to a war-zone (either in the military or as a civilian)?",2,0.0
+mhqukb_41,"In your life, have you ever been diagnosed with a life-threatening illness?",3,0.0
+mhqukb_40,"In your life, have you ever witnessed a sudden violent death (e.g. murder, suicide, aftermath of an accident)?",2,0.0
+mhqukb_6,"Have you ever had a time in your life lasting two weeks or more when you lost interest in most things like hobbies, work, or activities that usually give you pleasure?",2,0.0
+nds_9,How much you agree or disagree that there is too much drug use in your neighborhood?,4,0.0
+other_rxmedsforvitaminddeficiency,Are you currently prescribed medications and/or receiving treatment for vitamin D deficiency?,2,0.0
+nds_7,How much you agree or disagree that there are too many people hanging around on the streets near your home?,4,0.0
+nds_6,How much you agree or disagree that people in your neighborhood take good care of their houses and apartments?,4,0.0
+nds_5,How much you agree or disagree that your neighborhood is clean?,4,0.0
+nds_4,How much you agree or disagree that there are lot of abandoned buildings in your neighborhood?,4,0.0
+bfi2xs_1,I am someone who tends to be quiet.,5,0.0
+nds_3,How much you agree or disagree that vandalism is common in your neighborhood?,4,0.0
+bfi2xs_10,I am someone who has little interest in abstract ideas.,5,0.0
+bfi2xs_11,I am someone who is full of energy.,5,0.0
+nds_2,How much you agree or disagree that your neighborhood is noisy?,4,0.0
+nds_13,How much you agree or disagree that your neighborhood is safe?,4,0.0
+ace_11,"During your first 18 years of life, how often did anyone at least 5 years older than you or an adult, force you to have sex?",2,0.0
+nds_11,How much you agree or disagree that you are always having trouble with your neighbors?,3,0.0
+nds_10,How much you agree or disagree that there is too much alcohol use in your neighborhood?,4,0.0
+nds_1,How much you agree or disagree that there is a lot of graffiti in your neighborhood?,4,0.0
+bfi2xs_12,I am someone who assumes the best about people.,4,0.0
+bfi2xs_13,"I am someone who is reliable, can always be counted on.",3,0.0
+ace_10,"During your first 18 years of life, how often did anyone at least 5 years older than you or an adult, try to make you touch them sexually?",3,0.0
+ace_1,"During your first 18 years of life, did you live with anyone who was depressed, mentally ill, or suicidal?",2,0.0
+worryanxiety,"In your life, was there a period of 6 months or longer when you had problems with worry and anxiety?",2,0.0
+ace_8,"During your first 18 years of life, how often did a parent or adult in your home ever swear at you, insult you, or put you down?",3,0.0
+smokelesstobacco_smokelesstobaccofrequency,Smokeless Tobacco: Smokeless Tobacco Frequency,2,0.0
+ace_9,"During your first 18 years of life, how often did anyone at least 5 years older than you or an adult, ever touch you sexually?",3,0.0
+yesnone_menstrualstoppedreason,Yes None: Menstrual Stopped Reason,5,0.0
+nds_12,How much you agree or disagree that in your neighborhood people watch out for each other?,4,0.0
+sdoh_cpss_9,"In the last month, how often have you been angered because of things that were outside of your control?",5,0.0
+sdoh_dms_1,How often are you treated with less courtesy than other people when you go to a doctor's office or other health care provider?,3,0.0
+sdoh_dms_2,How often are you treated with less respect than other people when you go to a doctor's office or other health care provider?,3,0.0
+sdoh_dms_3,How often do you receive poorer service than others when you go to a doctor's office or other health care provider?,3,0.0
+sdoh_dms_4,How often does a doctor or nurse act as if he or she thinks you are not smart when you go to a doctor's office or other health care provider?,4,0.0
+sdoh_dms_5,How often does a doctor or nurse act as if he or she is afraid of you when you go to a doctor's office or other health care provider?,3,0.0
+sdoh_dms_6,How often do you feel like a doctor or nurse is not listening to what you were saying. when you go to a doctor's office or other health care provider?,5,0.0
+sdoh_dms_7,How often does a doctor or nurse act as if he or she is better than you when you go to a doctor's office or other health care provider?,4,0.0
+sdoh_eds_1,"In your day-to-day life, how often are you treated with less courtesy than other people?",6,0.0
+sdoh_eds_2,"In your day-to-day life, how often are you treated with less respect than other people?",6,0.0
+protocol-modifications-height,Height protocol modifications,2,0.0
+other_vitaminbdeficiencycurrently,Are you still seeing a doctor or health care provider for vitamin B deficiency?,2,0.0
+sdoh_eds_4,"In your day-to-day life, how often do people act as if they think you are not smart?",6,0.0
+pregnancy_1pregnancystatus,Pregnancy: 1 Pregnancy Status,2,0.0
+pmi_3,"Do you worry more than most people about being embarrassed, looking stupid, or being judged by other people?",2,0.0
+pmi_2,"Was there ever anything that you had to do over and over again and was hard to resist doing, like hand washing, checking the stove, or repeating something over and over a certain number of times or until it feels just right?",2,0.0
+pmi_1,"Have you ever been bothered with thoughts, images, or urges that kept coming back over and over, like concerns with germs, order, or experiencing horrific images or intrusive sexual thoughts, or urges to knock objects, or harming a loved one?",2,0.0
+sdoh_eds_5,"In your day-to-day life, how often do people act as if they are afraid of you?",4,0.0
+sdoh_eds_6,"In your day-to-day life, how often do people act as if they think you are dishonest?",4,0.0
+sdoh_eds_7,"In your day-to-day life, how often do people act as if they're better than you are?",6,0.0
+sdoh_eds_8,"In your day-to-day life, how often are you called names or insulted?",5,0.0
+sdoh_eds_9,"In your day-to-day life, how often are you threatened or harassed?",4,0.0
+sdoh_mos_ss_1,How often do you have someone to help you if you were confined to bed?,5,0.0
+sdoh_mos_ss_2,How often do you have someone to take you to the doctor if you need it?,5,0.0
+sdoh_eds_3,"In your day-to-day life, how often do you receive poorer service than other people at restaurants or stores?",4,0.0
+respiratory_rxmedsforasthma,Are you currently prescribed medications and/or receiving treatment for asthma?,2,0.0
+respiratory_rxmedsforchroniclungdisease,"Are you currently prescribed medications and/or receiving treatment for chronic lung disease (COPD, emphysema, or bronchitis)?",2,0.0
+respiratory_rxmedsforotherlungcondition,Are you currently prescribed medications and/or receiving treatment for other lung condition(s)?,2,0.0
+respiratory_rxmedsforsleepapnea,Are you currently prescribed medications and/or receiving treatment for sleep apnea?,2,0.0
+respiratory_sleepapneacurrently,Are you still seeing a doctor or health care provider for sleep apnea?,2,0.0
+respiratory_howoldwereyousleepapnea,About how old were you when you were first told you had sleep apnea?,2,0.0
+respiratory_howoldwereyouasthma,About how old were you when you were first told you had asthma?,3,0.0
+cantaffordcare_eyeglasses,Can't Afford Care: Eyeglasses,2,0.0
+scns_1,How much you agree or disagree that people around here are willing to help their neighbor?,5,0.0
+scns_2,How much you agree or disagree that people in your neighborhood generally get along with each other?,4,0.0
+scns_3,How much you agree or disagree that people in your neighborhood can be trusted?,5,0.0
+scns_4,How much you agree or disagree that people in your neighborhood share the same values?,5,0.0
+mhqukb_39,"In your life, have you ever been in a serious accident that you believed to be life-threatening at the time?",2,0.0
+sdoh_cpss_10,"In the last month, how often have you felt difficulties were piling up so high that you could not overcome them?",5,0.0
+ace_4,"During your first 18 years of life, did you live with anyone who served time or was sentenced to serve time in a prison, jail, or other correctional facility?",2,0.0
+sdoh_cpss_2,"In the last month, how often have you felt that you were unable to control the important things in your life?",5,0.0
+sdoh_cpss_3,"In the last month, how often have you felt nervous and ""stressed""?",5,0.0
+sdoh_cpss_4,"In the last month, how often have you felt confident about your ability to handle your personal problems?",5,0.0
+sdoh_cpss_5,"In the last month, how often have you felt that things were going your way?",5,0.0
+sdoh_cpss_6,"In the last month, how often have you found that you could not cope with all the things that you had to do?",5,0.0
+sdoh_cpss_7,"In the last month, how often have you been able to control irritations in your life?",5,0.0
+thebasics_birthplace,The Basics: Birthplace,2,0.0
+sdoh_cpss_8,"In the last month, how often have you felt that you were on top of things?",5,0.0
+respiratory_asthmacurrently,Are you still seeing a doctor or health care provider for asthma?,2,0.0
+protocol-modifications-weight,Weight protocol modifications,3,0.0
+sdoh_cpss_1,"In the last month, how often have you been upset because of something that happened unexpectedly?",5,0.0
+past3monthusefrequency_marijuana3monthuse,Past 3 Month Use Frequency: Marijuana 3 Month Use,5,0.0
+overallhealth_socialsatisfaction,Overall Health: Social Satisfaction,5,0.0
+overallhealth_ovaryremovalhistory,Overall Health: Ovary Removal History,3,0.0
+overallhealth_outsidetravel6month,Overall Health: Outside Travel 6 Month,2,0.0
+overallhealth_organtransplant,Overall Health: Organ Transplant,2,0.0
+overallhealth_menstrualstopped,Overall Health: Menstrual Stopped,3,0.0
+overallhealth_medicalformconfidence,Overall Health: Medical Form Confidence,5,0.0
+overallhealth_hysterectomyhistory,Overall Health: Hysterectomy History,2,0.0
+overallhealth_healthmaterialassistance,Overall Health: Health Material Assistance,5,0.0
+overallhealth_generalsocial,Overall Health: General Social,5,0.0
+overallhealth_generalquality,Overall Health: General Quality,5,0.0
+sdoh_mos_ss_3,How often do you have someone to prepare your meals if you were unable to do it yourself?,5,0.0
+overallhealth_generalmentalhealth,Overall Health: General Mental Health,6,0.0
+overallhealth_generalhealth,Overall Health: General Health,5,0.0
+overallhealth_everydayactivities,Overall Health: Everyday Activities,5,0.0
+overallhealth_emotionalproblem7days,Overall Health: Emotional Problem 7 Days,5,0.0
+overallhealth_difficultunderstandinfo,Overall Health: Difficult Understand Info,5,0.0
+overallhealth_averagefatigue7days,Overall Health: Average Fatigue 7 Days,5,0.0
+sdoh_ucla_ls8_3,How often do you feel that there is no one you can turn to?,4,0.0
+sdoh_ucla_ls8_9,How often do you feel that you are an outgoing person?,4,0.0
+other_vitaminddeficiencycurrently,Are you still seeing a doctor or health care provider for vitamin D deficiency?,2,0.0
+skeletalmuscular_carpaltunnelcurrently,Are you still seeing a doctor or health care provider for carpal tunnel syndrome?,2,0.0
+skeletalmuscular_fibromyalgiacurrently,Are you still seeing a doctor or health care provider for fibromyalgia?,2,0.0
+other_skinconditioncurrently,"Are you still seeing a doctor or health care provider for skin condition(s) (e.g., eczema, psoriasis)?",2,0.0
+overallhealth_generalphysicalhealth,Overall Health: General Physical Health,5,0.0
+sdoh_mos_ss_4,How often do you have someone to help you with daily chores if you were sick?,5,0.0
+sdoh_mos_ss_5,How often do you have someone to have a good time with?,5,0.0
+phq9_9,"Over the last 2 weeks, how often have you been bothered by thoughts that you would be better off dead or of hurting yourself in some way",2,0.0
+phq9_8,"Over the last 2 weeks, how often have you been bothered by moving or speaking so slowly that other people could have noticed? or the opposite - being so fidgety or restless that you have been moving around a lot more than usual",2,0.0
+phq9_7,"Over the last 2 weeks, how often have you been bothered by trouble concentrating on things, such as reading the newspaper or watching television",4,0.0
+phq9_6,"Over the last 2 weeks, how often have you been bothered by feeling bad about yourself or that you are a failure or have let yourself or your family down",4,0.0
+phq9_5,"Over the last 2 weeks, how often have you been bothered by poor appetite or overeating",4,0.0
+sdoh_mos_ss_6,How often do you have someone to turn to for suggestions about how to deal with a personal problem?,5,0.0
+sdoh_mos_ss_7,How often do you have someone who understands your problems?,5,0.0
+sdoh_mos_ss_8,How often do you have someone to love and make you feel wanted?,5,0.0
+sdoh_ucla_ls8_11,How often do you feel left out?,4,0.0
+phq9_4,"Over the last 2 weeks, how often have you been bothered by feeling tired or having little energy",4,0.0
+pcl_1,"In the past month, have you had repeated, disturbing memories, thoughts, or images of a stressful experience from the past?",4,0.0
+phq9_2,"Over the last 2 weeks, how often have you been bothered by feeling down, depressed, or hopeless",4,0.0
+phq9_1,"Over the last 2 weeks, how often have you been bothered by little interest or pleasure in doing things",4,0.0
+sdoh_ucla_ls8_14,How often do you feel isolated from others?,4,0.0
+sdoh_ucla_ls8_15,How often do you feel that you can find companionship when you want it?,4,0.0
+sdoh_ucla_ls8_17,How often do you feel that you are unhappy being so withdrawn?,4,0.0
+sdoh_ucla_ls8_18,How often do you feel that people are around you but not with you?,4,0.0
+sdoh_ucla_ls8_2,How often do you feel lack companionship?,4,0.0
+pcl_6,"In the past month, have you had difficulty concentrating?",5,0.0
+pcl_5,"In the past month, have you felt irritable or had angry outbursts?",4,0.0
+pcl_4,"In the past month, have you felt distant or cut off from other people?",4,0.0
+pcl_3,"In the past month, have you avoided activities or situations because they reminded you of a stressful experience from the past?",3,0.0
+pcl_2,"In the past month, have you felt very upset when something reminded you of a stressful experience from the past?",4,0.0
+phq9_3,"Over the last 2 weeks, how often have you been bothered by trouble falling or staying asleep, or sleeping too much",4,0.0
+digestive_rxmedsforhemorrhoids,Are you currently prescribed medications and/or receiving treatment for hemorrhoids?,2,0.0
+digestive_rxmedsforcolonpolyps,Are you currently prescribed medications and/or receiving treatment for colon polyps?,2,0.0
+digestive_rxmedsforacidreflux,Are you currently prescribed medications and/or receiving treatment for acid reflux?,2,0.0
+digestive_otherdigestiveconditioncurrently,Are you still seeing a doctor or health care provider for other digestive condition(s)?,2,0.0
+digestive_irritablebowelcurrently,Are you still seeing a doctor or health care provider for irritable bowel syndrome (IBS)?,2,0.0
+digestive_howoldwereyouirritablebowel,About how old were you when you were first told you had irritable bowel syndrome (IBS)?,2,0.0
+digestive_howoldwereyoucolonpolyps,About how old were you when you were first told you had colon polyps?,2,0.0
+digestive_howoldwereyouacidreflux,About how old were you when you were first told you had acid reflux?,3,0.0
+digestive_herniacurrently,Are you still seeing a doctor or health care provider for a hernia?,2,0.0
+digestive_hemorrhoidscurrently,Are you still seeing a doctor or health care provider for hemorrhoids?,2,0.0
+digestive_diverticulosiscurrently,Are you still seeing a doctor or health care provider for diverticulitis/diverticulosis?,2,0.0
+digestive_colonpolypscurrently,Are you still seeing a doctor or health care provider for colon polyps?,2,0.0
+digestive_acidrefluxcurrently,Are you still seeing a doctor or health care provider for acid reflux?,2,0.0
+cantaffordcare_emergencycare,Can't Afford Care: Emergency Care,2,0.0
+cantaffordcare_dentalcare,Can't Afford Care: Dental Care,2,0.0
+bfi2xs_14,"I am someone who is emotionally stable, not easily upset.",5,0.0
+circulatory_rxmedsforotherheartblood,Are you currently prescribed medications and/or receiving treatment for other heart or blood condition(s)?,2,0.0
+decidereceiveresults_confusedworried,Decide Receive Results: Confused Worried,2,0.0
+decidereceiveresults_hardtogetinsurance,Decide Receive Results: Hard To Get Insurance,2,0.0
+decidereceiveresults_helpsortout,Decide Receive Results: Help Sort Out,2,0.0
+decidereceiveresults_moreexpensivehealthcare,Decide Receive Results: More Expensive Healthcare,2,0.0
+delayedmedicalcare_cantaffordcopay,Delayed Medical Care: Can't Afford Co-pay,2,0.0
+delayedmedicalcare_childcare,Delayed Medical Care: Child Care,2,0.0
+cantaffordcare_delayedfillingrxtosavemoney,Can't Afford Care: Delayed Filling Rx To Save Money,2,0.0
+delayedmedicalcare_elderlycare,Delayed Medical Care: Elderly Care,2,0.0
+delayedmedicalcare_hadtopayoutofpocket,Delayed Medical Care: Had To Pay Out Of Pocket,2,0.0
+delayedmedicalcare_nervous,Delayed Medical Care: Nervous,2,0.0
+delayedmedicalcare_ruralarea,Delayed Medical Care: Rural Area,2,0.0
+delayedmedicalcare_timeoffwork,Delayed Medical Care: Time Off Work,2,0.0
+delayedmedicalcare_transportation,Delayed Medical Care: Transportation,2,0.0
+cantaffordcare_alternativetherapies,Can't Afford Care: Alternative Therapies,2,0.0
+cantaffordcare_boughtrxfromothercountry,Can't Afford Care: Bought Rx From Other Country,2,0.0
+delayedmedicalcare_deductibletoohigh,Delayed Medical Care: Deductible Too High,2,0.0
+gad7_2,"Over the last 2 weeks, how often have you been bothered by not being able to stop or control worrying",4,0.0
+gad7_1,"Over the last 2 weeks, how often have you been bothered by feeling nervous, anxious, or on edge",4,0.0
+familyhistory_familymedicalhistoryaware,"How much do you know about illnesses or health problems for your parents, grandparents, brothers, sisters, and/or children?",3,0.0
+endocrine_rxmedsforprediabetes,Are you currently prescribed medications and/or receiving treatment for prediabetes?,2,0.0
+endocrine_rxmedsforhypothyroidism,Are you currently prescribed medications and/or receiving treatment for hypothyroidism?,2,0.0
+endocrine_prediabetescurrently,Are you still seeing a doctor or health care provider for prediabetes?,2,0.0
+endocrine_howoldwereyouprediabetes,About how old were you when you were first told you had prediabetes?,2,0.0
+electronicsmoking_electricsmokeparticipant,Electronic Smoking: Electric Smoke Participant,2,0.0
+electronicsmoking_electricsmokefrequency,Electronic Smoking: Electric Smoke Frequency,3,0.0
+educationlevel_highestgrade,Education Level: Highest Grade,6,0.0
+disability_walkingclimbing,Disability: Walking Climbing,2,0.0
+disability_errandsalone,Disability: Errands Alone,2,0.0
+disability_dressingbathing,Disability: Dressing Bathing,2,0.0
+disability_difficultyconcentrating,Disability: Difficulty Concentrating,3,0.0
+bmmrs_6,How often do you feel that you are spiritually touched by the beauty of creation?,6,0.0
+digestive_rxmedsforirritablebowel,Are you currently prescribed medications and/or receiving treatment for irritable bowel syndrome (IBS)?,2,0.0
+digestive_rxmedsforotherdigestivecondition,Are you currently prescribed medications and/or receiving treatment for other digestive condition(s)?,2,0.0
+disability_blind,Disability: Blind,2,0.0
+disability_deaf,Disability: Deaf,2,0.0
+bfi2xs_15,"I am someone who is original, comes up with new ideas.",4,0.0
+bfi2xs_2,"I am someone who is compassionate, has a soft heart.",4,0.0
+bfi2xs_3,I am someone who tends to be disorganized.,5,0.0
+bfi2xs_4,I am someone who worries a lot.,5,0.0
+bmmrs_5,"How often do you feel God's (or a higher power's) love for you, directly or through others?",7,0.0
+bfi2xs_6,"I am someone who is dominant, acts as a leader.",5,0.0
+bfi2xs_7,I am someone who is sometimes rude to others.,4,0.0
+bfi2xs_8,I am someone who has difficulty getting started on tasks.,5,0.0
+bfi2xs_9,"I am someone who tends to feel depressed, blue.",5,0.0
+bmmrs_1,How often do you feel God's (or a higher power's) presence?,7,0.0
+bmmrs_2,How often do you find strength and comfort in your religion?,7,0.0
+bmmrs_3,How often do you feel deep inner peace or harmony?,6,0.0
+bmmrs_4,How often do you desire to be closer to or in union with God (or a higher power)?,7,0.0
+bfi2xs_5,"I am someone who is fascinated by art, music, or literature.",5,0.0
+cidi5_26,"Have you ever been unable to stop pulling out your hair, eyebrows or eyelashes?",2,0.0
+cidi5_25,Have you ever been unable to stop picking at your skin?,2,0.0
+cidi5_21,"Did you ever hear voices that other people did not hear like voices coming from inside your head talking to you or about you, or voices coming out of the air when there was no one around?",2,0.0
+cidi5_19,About how many panic attacks have you ever had in your life?,3,0.0
+cidi5_18,"After these attacks started, did you worry a lot about having another attack or do anything differently to avoid having another attack?",2,0.0
+cidi5_17,"Have any of these panic attacks occurred ""out of the blue"" for no apparent reason?",2,0.0
+cidi5_16,"With this definition in mind, did you ever in your life have a panic attack?",2,0.0
+cidi5_14,"During those 6 months, how often did you have difficulty falling or staying asleep or have restless, unsatisfying sleep?",4,0.0
+cidi5_13,"During those 6 months, how often did you have muscle aches or tension?",5,0.0
+cidi5_12,"During those 6 months, how often did you feel irritated, annoyed, or grouchy?",4,0.0
+cidi5_11,"During those 6 months, how often did you have difficulty concentrating or your mind going blank?",5,0.0
+ss_3,Did you ever make a suicide attempt where you purposefully hurt yourself with at least some intention to die?,2,0.0
+ss_2,Did you ever in your life have thoughts of killing yourself?,2,0.0
+ss_1,"Did you ever have thoughts of purposely hurting yourself without wanting to die? (for example, cutting or burning)",2,0.0
+smoking_smokefrequency,Smoking: Smoke Frequency,3,0.0
+circulatory_rxmedsforhighcholesterol,Are you currently prescribed medications and/or receiving treatment for high cholesterol?,2,0.0
+skeletalmuscular_rxmedsforosteoarthritis,Are you currently prescribed medications and/or receiving treatment for osteoarthritis?,2,0.0
+skeletalmuscular_rxmedsforosteoporosis,Are you currently prescribed medications and/or receiving treatment for osteoporosis?,2,0.0
+skeletalmuscular_rxmedsforotherarthritis,Are you currently prescribed medications and/or receiving treatment for other arthritis?,2,0.0
+skeletalmuscular_rxmedsforotherbonejointmusclecond,"Are you currently prescribed medications and/or receiving treatment for other bone, joint, or muscle condition(s)?",2,0.0
+skeletalmuscular_rxmedsforrheumatoidarthritis,Are you currently prescribed medications and/or receiving treatment for rheumatoid arthritis (RA)?,2,0.0
+skeletalmuscular_rxmedsforspinemusclebone,"Are you currently prescribed medications and/or receiving treatment for spine, muscle, or bone disorders (non-cancer)?",2,0.0
+skeletalmuscular_spinemusclebonecurrently,"Are you still seeing a doctor or health care provider for spine, muscle, or bone disorders (non-cancer)?",2,0.0
+smoking_seriousquitattempt,Smoking: Serious Quit Attempt,2,0.0
+asrs_3,During the past 6 months How often do you have problems remembering appointments or obligations?,5,0.0
+asrs_4,"During the past 6 months When you have a task that requires a lot of thought, how often do you avoid or delay getting started?",5,0.0
+asrs_5,During the past 6 months How often do you fidget or squirm with your hands or feet when you have to sit down for a long time?,5,0.0
+asrs_6,"During the past 6 months How often do you feel overly active and compelled to do things, like you were driven by a motor?",5,0.0
+ace_6,"During your first 18 years of life, how often did your parents or adults in your home ever slap, hit, kick, punch or beat each other up?",3,0.0
+ace_5,"During your first 18 years of life, were your parents separated or divorced?",2,0.0
+smokelesstobacco_smokelesstobaccoparticipant,Smokeless Tobacco: Smokeless Tobacco Participant,2,0.0
+smoking_100cigslifetime,Smoking: 100 Cigs Lifetime,2,0.0
+asrs_2,During the past 6 months How often do you have difficulty getting things in order when you have to do a task that requires organization?,5,0.0
+circulatory_rxmedsforatrialfibrillation,Are you currently prescribed medications and/or receiving treatment for atrial fibrillation (a-fib) or atrial flutter (or a-flutter)?,2,0.0
+cidi5_10,"During those 6 months, how often did you feel restless, keyed up, or on edge?",5,0.0
+chis_1_xx,"Since you speak a language other than English at home, we are interested in your own thoughts about how well you think you speak English. Would you say you speak English...",2,0.0
+chis_1,Do you speak a language other than English at home?,2,0.0
+cdc_covid_xx_type_dose3,What type of vaccine did you receive for the 3rd dose?,2,0.0
+cdc_covid_xx_dose4,Have you received a dose in addition to the one(s) previously indicated? This includes boosters or 4 full doses of the COVID-19 vaccine.,2,0.0
+cdc_covid_xx_b_seconddose,Which vaccine did you receive for your second dose of the COVID-19 vaccination?,2,0.0
+cdc_covid_xx_b_firstdose,Which vaccine did you receive for your first dose of the COVID-19 vaccination?,3,0.0
+cdc_covid_xx_b_dose3,Which vaccine did you receive for your 3rd dose of the COVID-19 vaccination?,2,0.0
+cdc_covid_xx_b,Which vaccine did you receive?,2,0.0
+cdc_covid_xx_a,How many doses of the vaccine did you receive?,2,0.0
+cdc_covid_xx,Did you receive the COVID-19 vaccination?,2,0.0
+circulatory_rxmedsforanemia,Are you currently prescribed medications and/or receiving treatment for anemia?,2,0.0
+circulatory_prescribedmedsforhypertension,Are you currently prescribed medications and/or receiving treatment for high blood pressure (hypertension)?,2,0.0
+circulatory_otherheartbloodcurrently,Are you still seeing a doctor or health care provider for other heart or blood condition(s)?,2,0.0
+cidi5_27,"Were you ever in your life so painfully shy or scared of social situations (like attending a party, speaking to strangers, eating in public) that you avoided social situations whenever you could?",2,0.0
+cidi5_29,Did this ever last for more than 6 months?,2,0.0
+cidi5_30,"Some people have a lot of fear about things like going out of the house alone, being in a crowd, going over bridges, or traveling by bus. Were you ever in your life frightened by any of these situations?",2,0.0
+cidi5_4,"In your life, have you ever had your life in danger because of a fire, flood or natural disaster (like a hurricane, tornado, or earthquake)?",2,0.0
+cidi5_5,"In your life, have you ever had another experience where your life was in danger or threatened?",2,0.0
+cidi5_6,"During those 6 months, how often did you feel worried and anxious?",4,0.0
+cidi5_7,"During those 6 months, how often did you worry about a number of different things in your life, such as your work, family, health, or finances?",4,0.0
+cidi5_8,"During those 6 months, how often did you worry excessively or too much?",4,0.0
+circulatory_hypertensioncurrently,Are you still seeing a doctor or health care provider for high blood pressure (hypertension)?,2,0.0
+cigarsmoking_cigarsmokeparticipant,Cigar Smoking: Cigar Smoke Participant,2,0.0
+cigarsmoking_currentcigarfrequency,Cigar Smoking: Current Cigar Frequency,3,0.0
+circulatory_anemiacurrently,Are you still seeing a doctor or health care provider for anemia?,2,0.0
+circulatory_highcholesterolcurrently,Are you still seeing a doctor or health care provider for high cholesterol?,2,0.0
+circulatory_howoldwereyouanemia,About how old were you when you were first told you had anemia?,3,0.0
+circulatory_howoldwereyouatrialfibrillation,About how old were you when you were first told you had atrial fibrillation (a-fib) or atrial flutter (or a-flutter)?,2,0.0
+circulatory_howoldwereyouhighcholesterol,About how old were you when you were first told you had high cholesterol?,2,0.0
+circulatory_howoldwereyouhypertension,About how old were you when you were first told you had high blood pressure (hypertension)?,2,0.0
+cidi5_9,"During those 6 months, how often did you have trouble controlling your worry?",4,0.0
+mentalhealth_howoldwereyoudepression,About how old were you when you were first told you had depression?,2,0.0
+mentalhealth_howoldwereyouanxiety,About how old were you when you were first told you had anxiety reaction/panic disorder?,2,0.0
+mentalhealth_howoldwereyouadhd,About how old were you when you were first told you had attention-deficit/hyperactivity disorder (ADHD)?,2,0.0
+mentalhealth_depressioncurrently,Are you still seeing a doctor or health care provider for depression?,2,0.0
+mentalhealth_anxietycurrently,Are you still seeing a doctor or health care provider for anxiety reaction/panic disorder?,2,0.0
+mentalhealth_adhdcurrently,Are you still seeing a doctor or health care provider for attention-deficit/hyperactivity disorder (ADHD)?,2,0.0
+maritalstatus_currentmaritalstatus,Marital Status: Current Marital Status,6,0.0
+livingsituation_stablehouseconcern,Living Situation: Stable House Concern,2,0.0
+livingsituation_howmanylivingyears,Living Situation: How Many Living Years,6,0.0
+livingsituation_currentliving,Living Situation: Current Living,4,0.0
+kidney_kidneystonescurrently,Are you still seeing a doctor or health care provider for kidney stones?,2,0.0
+kidney_kidneyconditions,Kidney: Kidney Conditions,2,0.0
+ips_7,The crime rate in my neighborhood makes it unsafe to go on walks at night. Would you say that you...,4,0.0
+ips_6,"My neighborhood has several free or low-cost recreation facilities, such as parks, walking trails, bike paths, recreation centers, playgrounds, public swimming pools, etc. Would you say that you...",4,0.0
+ips_5,"There are facilities to bicycle in or near my neighborhood, such as special lanes, separate paths or trails, or shared use paths for cycles and pedestrians. Would you say that you...",5,0.0
+gad7_3,"Over the last 2 weeks, how often have you been bothered by worrying too much about different things",4,0.0
+income_annualincome,Income: Annual Income,9,0.0
+infectiousdisease_howoldother,About how old were you when you were first told you had other infectious disease(s)?,2,0.0
+infectiousdiseases_chronicsinuscurrently,Are you still seeing a doctor or health care provider for chronic sinus infections?,2,0.0
+infectiousdiseases_howoldwereyouchickenpox,About how old were you when you were first told you had chickenpox?,3,0.0
+infectiousdiseases_howoldwereyouchronicsinus,About how old were you when you were first told you had chronic sinus infections?,3,0.0
+infectiousdiseases_howoldwereyouurinarytract,About how old were you when you were first told you had recurrent urinary tract infections (UTI)/bladder infections?,2,0.0
+infectiousdiseases_rxmedsforchronicsinus,Are you currently prescribed medications and/or receiving treatment for chronic sinus infections?,2,0.0
+ips_4,There are sidewalks on most of the streets in my neighborhood. Would you say that you...,5,0.0
+infectiousdiseases_urinarytractcurrently,Are you still seeing a doctor or health care provider for recurrent urinary tract infections (UTI)/bladder infections?,2,0.0
+insurance_healthcarecoverage,Insurance: Healthcare Coverage,3,0.0
+insurance_healthinsurance,Insurance: Health Insurance,2,0.0
+insurance_insuranceaccepted,Insurance: Insurance Accepted,2,0.0
+ips_1,What is the main type of housing in your neighborhood?,5,0.0
+ips_16,The crime rate in my neighborhood makes it unsafe to go on walks during the day. Would you say that you...,4,0.0
+ips_2,"Many shops, stores, markets or other places to buy things I need are within easy walking distance of my home. Would you say that you...",4,0.0
+ips_3,"It is within a 10-15 minute walk to a transit stop (such as bus, train, trolley, or tram) from my home. Would you say that you...",4,0.0
+infectiousdiseases_rxmedsforurinarytract,Are you currently prescribed medications and/or receiving treatment for recurrent urinary tract infections (UTI)/bladder infections?,2,0.0
+mhqukb_38,"In your life, have you ever been attacked, mugged, robbed, or been the victim of a physically violent crime?",2,0.0
+mhqukb_37,"In your life, have you ever been a victim of a sexual assault, whether by a stranger or someone you knew?",2,0.0
+mhqukb_36,"In your life, have you ever experienced sexual assault by a partner or ex-partner?",2,0.0
+mhqukb_35,"In your life, have you ever had a partner or ex-partner who repeatedly put you down to the extent where you felt worthless?",3,0.0
+mhqukb_34,"In your life, have you ever had a partner or ex-partner deliberately hit you or use violence against you?",2,0.0
+mhqukb_33,Did talking therapy help?,2,0.0
+mhqukb_31_sertraline,Did sertraline help?,2,0.0
+mhqukb_31_other,Did the other antidepressants help?,2,0.0
+mhqukb_31_fluoxetine,Did fluoxetine help?,2,0.0
+mhqukb_29,"During feelings of depression or loss of interest Did you ever tell a professional about these problems (medical doctor, psychologist, social worker, counselor, nurse, clergy, or other helping professional)?",2,0.0
+mhqukb_27,Did this episode occur within months of giving birth? Or has it been suggested you had post-partum depression?,2,0.0
+mhqukb_25,"Enter number of times you had a period lasting two or more weeks when you had feelings of depression or loss of interest. If you don't know, please use your best guess.",2,0.0
+mhqukb_24,How many periods did you have in your life lasting two or more weeks where you felt like this?,2,0.0
+mhqukb_23,"Some people who have had feelings of depression or loss of interest find that they have difficulties coping with rejection or negative responses from other people, even outside these periods. Does this sound like you?",3,0.0
+mhqukb_22,"Think about your roles at the time of this episode, including study/employment, childcare and housework, leisure pursuits. How much did these problems interfere with your life or activities?",4,0.0
+mentalhealth_howoldwereyoueatingdisorder,About how old were you when you were first told you had an eating disorder?,2,0.0
+mentalhealth_ptsdcurrently,Are you still seeing a doctor or health care provider for post-traumatic stress disorder (PTSD)?,2,0.0
+mentalhealth_rxmedsforadhd,Are you currently prescribed medications and/or receiving treatment for attention-deficit/hyperactivity disorder (ADHD)?,2,0.0
+mentalhealth_rxmedsforanxiety,Are you currently prescribed medications and/or receiving treatment for anxiety reaction/panic disorder?,2,0.0
+mentalhealth_rxmedsfordepression,Are you currently prescribed medications and/or receiving treatment for depression?,2,0.0
+mentalhealth_rxmedsforptsd,Are you currently prescribed medications and/or receiving treatment for post-traumatic stress disorder (PTSD)?,2,0.0
+mhqukb_10,Did your mood brighten in response to positive events?,2,0.0
+mhqukb_11,Was your mood worse,3,0.0
+mhqukb_21,"About how long altogether did you feel this way? Count the time before, during and after the worst two weeks.",6,0.0
+mhqukb_13,Did you experience heavy feelings in your arms or legs?,2,0.0
+mhqukb_14,Did you experience changes in your appetite?,3,0.0
+mhqukb_15,"Did you gain or lose weight without trying, or did you stay about the same weight?",4,0.0
+mhqukb_16,"Did you have trouble falling asleep, staying asleep or sleeping too much?",2,0.0
+mhqukb_17,Did you have a lot more trouble concentrating than usual?,2,0.0
+mhqukb_18,"People sometimes feel down on themselves, no good, worthless. Did you feel this way?",2,0.0
+mhqukb_19,Did you feel excessive guilt or guilt out of proportion to the reality of the situation?,2,0.0
+mhqukb_20,"Did you think a lot about death - either your own, someone else's or death in general?",2,0.0
+mhqukb_12,Did you feel more tired out or low on energy than is usual for you?,2,0.0
+healthadvice_spokentomedicalspecialist,Health Advice: Spoken To Medical Specialist,2,0.0
+healthadvice_spokentogeneraldoctor,Health Advice: Spoken To General Doctor,2,0.0
+healthadvice_spokentoeyedoctor,Health Advice: Spoken To Eye Doctor,2,0.0
+healthadvice_spokentodentist,Health Advice: Spoken To Dentist or Orthodontist,2,0.0
+healthadvice_spokentochiropractor,Health Advice: Spoken To Chiropractor,2,0.0
+healthadvice_respectedbyprovider,Health Advice: Respected By Provider,3,0.0
+healthadvice_podiatristvisits,Health Advice: Podiatrist Visits,3,0.0
+healthadvice_placeforhealthadvice,Health Advice: Place for Health Advice,3,0.0
+healthadvice_physicaltherapistvisits,"Health Advice: Physical Therapist, Speech Therapist, Respiratory Therapist, Audiologist, or Occupational Therapist Visits",7,0.0
+healthadvice_obgynvisits,Health Advice: OB/GYN Visits,3,0.0
+healthadvice_nursepractitionervisits,"Health Advice: Nurse Practitioner, Physician Assistant, or Midwife Visits",4,0.0
+healthadvice_mentalhealthprofessionalvisits,Health Advice: Mental Health Professional Visits,7,0.0
+healthadvice_medicalspecialistvisits,Health Advice: Medical Specialist Visits,7,0.0
+healthadvice_generaldoctorvisits,Health Advice: General Doctor Visits,7,0.0
+healthadvice_eyedoctorvisits,Health Advice: Eye Doctor Visits,3,0.0
+hvs_2,"Within the past 12 months, were you worried whether the food you had bought just didn't last and you didn't have money to get more?",3,0.0
+cantaffordcare_followupcare,Can't Afford Care: Follow-up Care,2,0.0
+cantaffordcare_healthcareprovider,Can't Afford Care: Healthcare Provider,2,0.0
+cantaffordcare_lowercostrxtosavemoney,Can't Afford Care: Lower Cost Rx To Save Money,2,0.0
+cantaffordcare_mentalhealthcounseling,Can't Afford Care: Mental Health Counseling,2,0.0
+cantaffordcare_prescriptionmedicines,Can't Afford Care: Prescription Medicines,2,0.0
+cantaffordcare_skippedmedtosavemoney,Can't Afford Care: Skipped Med To Save Money,2,0.0
+cantaffordcare_specialist,Can't Afford Care: Specialist,2,0.0
+healthadvice_easeofunderstanding,Health Advice: Ease of Understanding,3,0.0
+cantaffordcare_worriedaboutpaying,Can't Afford Care: Worried About Paying,3,0.0
+gad7_4,"Over the last 2 weeks, how often have you been bothered by trouble relaxing",4,0.0
+gad7_5,"Over the last 2 weeks, how often have you been bothered by being so restless that it's hard to sit still",3,0.0
+gad7_6,"Over the last 2 weeks, how often have you been bothered by becoming easily annoyed or irritable",4,0.0
+gad7_7,"Over the last 2 weeks, how often have you been bothered by feeling afraid as if something awful might happen",4,0.0
+healthadvice_askedforopinion,Health Advice: Asked For Opinion,4,0.0
+healthadvice_chiropractorvisits,Health Advice: Chiropractor Visits,5,0.0
+healthadvice_dentistvisits,Health Advice: Dentist or Orthodontist Visits,4,0.0
+cantaffordcare_tooklessmedtosavemoney,Can't Afford Care: Took Less Med To Save Money,2,0.0
+hvs_1,"Within the past 12 months, were you worried whether your food would run out before you got money to buy more?",3,0.0
+hookahsmoking_hookahsmokeparticipant,Hookah Smoking: Hookah Smoke Participant,2,0.0
+hookahsmoking_currenthookahfrequency,Hookah Smoking: Current Hookah Frequency,2,0.0
+homeown_currenthomeown,Home Own: Current Home Own,3,0.0
+hearingvision_tinnituscurrently,Are you still seeing a doctor or health care provider for tinnitus?,2,0.0
+hearingvision_rxmedsforotherhearingeyecondition,Are you currently prescribed medications and/or receiving treatment for other hearing or eye condition(s)?,2,0.0
+hearingvision_rxmedsfornearsightedness,Are you currently prescribed medications and/or receiving treatment for nearsightedness?,2,0.0
+hearingvision_rxmedsforhearingloss,Are you currently prescribed medications and/or receiving treatment for severe hearing loss or partial deafness in one or both ears?,2,0.0
+hearingvision_rxmedsforfarsightedness,Are you currently prescribed medications and/or receiving treatment for farsightedness?,2,0.0
+hearingvision_rxmedsfordryeyes,Are you currently prescribed medications and/or receiving treatment for dry eyes?,2,0.0
+hearingvision_rxmedsforcataracts,Are you currently prescribed medications and/or receiving treatment for cataracts?,2,0.0
+hearingvision_rxmedsforastigmatism,Are you currently prescribed medications and/or receiving treatment for astigmatism?,2,0.0
+hearingvision_otherhearingeyeconditioncurrently,Are you still seeing a doctor or health care provider for other hearing or eye condition(s)?,2,0.0
+hearingvision_nearsightednesscurrently,Are you still seeing a doctor or health care provider for nearsightedness?,2,0.0
+hearingvision_howoldwereyoutinnitus,About how old were you when you were first told you had tinnitus?,2,0.0
+healthadvice_spokentomentalhealthprofessional,Health Advice: Spoken To Mental Health Professional,2,0.0
+healthadvice_spokentonursepractitioner,Health Advice: Spoken To Nurse Practitioner,2,0.0
+healthadvice_spokentoobgyn,Health Advice: Spoken To OB/GYN,2,0.0
+healthadvice_spokentophysicaltherapist,"Health Advice: Spoken To Physical Therapist, Speech Therapist, Respiratory Therapist, Audiologist, or Occupational Therapist",2,0.0
+healthadvice_spokentopodiatrist,Health Advice: Spoken To Podiatrist,2,0.0
+healthadvice_spokentoprofessional,Health Advice: Spoken To Professional,4,0.0
+healthadvice_spokentotraditionalhealer,Health Advice: Spoken To Traditional Healer,2,0.0
+healthadvice_whatkindofplace,Health Advice: What Kind Of Place,4,0.0
+hearingvision_howoldwereyounearsightedness,About how old were you when you were first told you had nearsightedness?,3,0.0
+hearingvision_cataractscurrently,Are you still seeing a doctor or health care provider for cataracts?,2,0.0
+hearingvision_dryeyescurrently,Are you still seeing a doctor or health care provider for dry eyes?,2,0.0
+hearingvision_farsightednesscurrently,Are you still seeing a doctor or health care provider for farsightedness?,2,0.0
+hearingvision_hearinglosscurrently,Are you still seeing a doctor or health care provider for severe hearing loss or partial deafness in one or both ears?,2,0.0
+hearingvision_howoldwereyouastigmatism,About how old were you when you were first told you had astigmatism?,3,0.0
+hearingvision_howoldwereyoucataracts,About how old were you when you were first told you had cataracts?,2,0.0
+hearingvision_howoldwereyoudryeyes,About how old were you when you were first told you had dry eyes?,2,0.0
+hearingvision_howoldwereyoufarsightedness,About how old were you when you were first told you had farsightedness?,3,0.0
+hearingvision_astigmatismcurrently,Are you still seeing a doctor or health care provider for astigmatism?,2,0.0
+cancer_howoldwereyouskincancer,About how old were you when you were first told you had skin cancer?,2,
+cancer_rxmedsforskincancer,Are you currently prescribed medications and/or receiving treatment for skin cancer?,2,
+cancer_skincancercurrently,Are you still seeing a doctor or health care provider for skin cancer?,2,

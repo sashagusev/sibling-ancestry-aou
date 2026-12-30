@@ -1,0 +1,14 @@
+variable,kind,binary
+household income (9 brackets),environment,False
+education (8 levels),environment,False
+married or partnered,environment,True
+other people in household,environment,False
+born in the USA,environment,True
+zip3 deprivation_index,area,False
+zip3 median_income,area,False
+zip3 fraction_poverty,area,False
+zip3 fraction_high_school_edu,area,False
+zip3 fraction_no_health_ins,area,False
+zip3 fraction_vacant_housing,area,False
+zip3 fraction_assisted_income,area,False
+"white blood cell count, log",lab,False

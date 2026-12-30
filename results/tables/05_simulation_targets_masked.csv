@@ -1,0 +1,11 @@
+ancestry,quantity,value,se,role,note
+AFR,sd_family,0.070749,,set-up,standard deviation of a sibship's mean share
+AFR,sd_within,0.016822,,set-up,standard deviation of a sibling's deviation from it
+AFR,within_income_share,0.42254,,tuned exactly,"variance of income between siblings of a sibship, over its variance among unrelated people"
+AFR,population_slope,-1.809052,0.05558,tuned exactly,
+AFR,sibling_slope,3.182107,1.002322,scored,
+AFR,sibling_family_income_gap_sd,-0.254129,0.017853,tuned exactly,sibling families minus unrelated people
+AFR,ancestry_gap_sd,0.123007,0.0152,scored,sibling families minus unrelated people
+AFR,trio_shift,-6.8e-05,0.001196,scored,child minus the parents' mean; z -0.06
+AFR,enrolled_income_gap_sd,-0.819278,,tuned exactly,"unrelated people minus the nation, in the nation's standard deviation"
+AFR,income_difference_ratio,0.784857,0.026863,scored,enrolled siblings over reweighted national siblings

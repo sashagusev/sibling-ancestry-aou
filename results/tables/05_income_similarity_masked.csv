@@ -1,0 +1,4 @@
+pairs,rms_difference,se_rms_difference,national_rms_difference,se_national,ratio,se_ratio,same_bracket_share,se_same_bracket_share,expected_own_income_only,se_expected_own_income_only,z_own_income_only,expected_selection_on_similarity,se_expected_selection_on_similarity,z_selection_on_similarity,expected_shared_reporting,se_expected_shared_reporting,z_shared_reporting
+All pairs,1.8601,0.054908,2.37,0.040612,0.78486,0.026863,0.38443,0.014092,0.32357,0.012168,3.2688,0.37549,0.013059,0.46559,0.58332,0.0074955,-12.461
+Same zip-code area,1.6686,0.070277,2.0994,0.031554,0.79479,0.035582,0.41281,0.016168,0.36597,0.012808,2.2711,0.4166,0.013417,-0.18025,0.59949,0.0080906,-10.326
+Different zip-code areas,2.1001,0.10475,2.716,0.054657,0.77325,0.041643,0.33951,0.035421,0.24984,0.01039,2.4291,0.30555,0.01158,0.9111,0.55147,0.0062123,-5.8941

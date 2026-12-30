@@ -1,0 +1,12 @@
+source,stage,traits
+area measures,large enough,7
+diagnoses,left out: an answer too rare among siblings,1575
+diagnoses,large enough,529
+diagnoses,left out: too few sibling contrasts,31
+measurements,left out: too few sibling contrasts,172
+measurements,large enough,59
+measurements,left out: too few unrelated people,7
+survey answers,left out: too few sibling contrasts,1816
+survey answers,large enough,630
+survey answers,left out: too few unrelated people,254
+survey answers,left out: an answer too rare among siblings,21

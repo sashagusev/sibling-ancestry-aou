@@ -1,0 +1,88 @@
+name,trait,weight_share,b_population,b_siblings
+All except education and income and zip-code area measures,survey: Recreational Drug Use: Which Drugs Used = Which Drugs Used: Hallucinogens Use,-0.091182,-0.80881,1.0984
+All except education and income and zip-code area measures,survey: Alcohol: Alcohol Participant = Alcohol Participant: No,0.089413,0.85785,-1.2071
+All except education and income and zip-code area measures,survey: Hookah Smoking: Hookah Smoke Participant = Hookah Smoke Participant: No,0.083005,0.66737,-0.82906
+All except education and income and zip-code area measures,survey: Overall Health: Difficult Understand Info = Difficult Understand Info: Sometimes,0.066772,0.69749,-0.95627
+All except education and income and zip-code area measures,survey: Overall Health: Medical Form Confidence = Medical Form Confidence: A Little Bit,0.050018,0.44446,-0.5856
+All except education and income and zip-code area measures,survey: Overall Health: Health Material Assistance = Health Material Assistance: Sometimes,0.046578,0.60882,-1.142
+All except education and income and zip-code area measures,scored: Overall Health: Health Material Assistance,-0.044298,-0.79506,2.0361
+All except education and income and zip-code area measures,survey: Cigar Smoking: Cigar Smoke Participant = Cigar Smoke Participant: No,0.04392,0.61455,-0.15882
+All except education and income and zip-code area measures,survey: Recreational Drug Use: Which Drugs Used = Which Drugs Used: Prescription Stimulants Use,-0.041534,-0.58591,1.3293
+All except education and income and zip-code area measures,survey: Active Duty: Active Duty Serve Status = Active Duty Serve Status: No,0.038883,0.30298,0.56842
+All except education and income and zip-code area measures,survey: Overall Health: Social Satisfaction = Social Satisfaction: Good,0.037248,0.26256,-2.3271
+All except education and income and zip-code area measures,survey: Recreational Drug Use: Which Drugs Used = Which Drugs Used: Sedatives Use,-0.036501,-0.52027,0.65548
+All except education and income and zip-code area measures,scored: Overall Health: Medical Form Confidence,-0.034329,-0.63482,0.25721
+All except education and income and zip-code area measures,survey: Overall Health: General Quality = General Quality: Very Good,-0.033896,-0.36544,1.7594
+All except education and income and zip-code area measures,scored: Overall Health: Everyday Activities,-0.032294,-0.56926,1.0851
+All except education and income and zip-code area measures,scored: Overall Health: Difficult Understand Info,-0.029708,-0.80108,2.5043
+All except education and income and zip-code area measures,survey: Overall Health: Difficult Understand Info = Difficult Understand Info: Always,0.027738,0.37873,-2.48
+All except education and income and zip-code area measures,survey: Overall Health: Difficult Understand Info = Difficult Understand Info: Often,0.027041,0.31119,0.53723
+All except education and income and zip-code area measures,scored: Recreational Drug Use: Which Drugs Used,0.024824,0.77549,1.1329
+All except education and income and zip-code area measures,survey: Overall Health: Medical Form Confidence = Medical Form Confidence: Not At All,0.023972,0.34864,-3.2905
+All except education and income and zip-code area measures,survey: Overall Health: Health Material Assistance = Health Material Assistance: Always,0.019563,0.39898,-2.3692
+All except education and income and zip-code area measures,survey: Overall Health: General Physical Health = General Physical Health: Very Good,-0.016398,-0.33181,-0.75477
+All except education and income and zip-code area measures,survey: Overall Health: Everyday Activities = Everyday Activities: Moderately,0.012862,0.26113,-0.36822
+All except education and income and zip-code area measures,survey: Electronic Smoking: Electric Smoke Participant = Electric Smoke Participant: No,0.011406,0.42121,0.16274
+All except education and income and zip-code area measures,survey: Overall Health: Medical Form Confidence = Medical Form Confidence: Somewhat,0.010826,0.39977,1.0639
+All except education and income and zip-code area measures,survey: Overall Health: General Health = General Health: Very Good,-0.0095356,-0.35597,0.15735
+All except education and income and zip-code area measures,survey: Overall Health: Health Material Assistance = Health Material Assistance: Often,0.0076236,0.26878,0.58249
+All except education and income and zip-code area measures,survey: Overall Health: Everyday Activities = Everyday Activities: A Little,0.0041424,0.31995,0.10613
+All except education and income and zip-code area measures,scored: Overall Health: General Quality,-0.0016125,0.27296,-1.6899
+All except education and income and zip-code area measures,scored: Overall Health: General Health,0.0015223,0.3305,-1.3232
+All except education and income and zip-code area measures,survey: Recreational Drug Use: Which Drugs Used = Which Drugs Used: Prescription Opioids Use,-0.0013551,-0.39488,-1.5455
+All traits,zip3 deprivation_index,-0.14764,0.75883,-1.5251
+All traits,zip3 fraction_no_health_ins,0.087103,0.87136,-0.33531
+All traits,zip3 fraction_assisted_income,0.060235,0.50164,-1.4852
+All traits,zip3 median_income,-0.056276,-0.78335,1.4958
+All traits,scored: Education Level: Highest Grade,-0.04978,-1.7428,0.96014
+All traits,zip3 fraction_vacant_housing,0.044495,0.99414,-0.54294
+All traits,survey: Recreational Drug Use: Which Drugs Used = Which Drugs Used: Hallucinogens Use,-0.029096,-0.80881,1.0984
+All traits,survey: Marital Status: Current Marital Status = Current Marital Status: Never Married,0.027231,0.48216,0.080053
+All traits,scored: Home Own: Current Home Own,-0.025933,-0.76386,2.9839
+All traits,survey: Education Level: Highest Grade = Highest Grade: Advanced Degree,-0.023523,-1.1018,-0.57474
+All traits,survey: Overall Health: Difficult Understand Info = Difficult Understand Info: Sometimes,0.023305,0.69749,-0.95627
+All traits,scored: Recreational Drug Use: Which Drugs Used,0.022414,0.77549,1.1329
+All traits,survey: Hookah Smoking: Hookah Smoke Participant = Hookah Smoke Participant: No,0.021449,0.66737,-0.82906
+All traits,lab: Diastolic blood pressure (millimeter mercury column),0.021222,0.48219,0.81899
+All traits,survey: Education Level: Highest Grade = Highest Grade: College One to Three,-0.020201,-0.4095,1.3438
+All traits,survey: Alcohol: Alcohol Participant = Alcohol Participant: No,0.019612,0.85785,-1.2071
+All traits,survey: Insurance: Health Insurance = Health Insurance: No,0.018903,0.61288,-2.5585
+All traits,survey: Marital Status: Current Marital Status = Current Marital Status: Widowed,0.017637,0.22576,-0.18527
+All traits,survey: Marital Status: Current Marital Status = Current Marital Status: Separated,0.017625,0.30986,-0.20952
+All traits,survey: Education Level: Highest Grade = Highest Grade: College Graduate,-0.017409,-0.71812,0.79963
+All traits,survey: Cigar Smoking: Cigar Smoke Participant = Cigar Smoke Participant: No,0.016652,0.61455,-0.15882
+All traits,zip3 fraction_poverty,0.015136,0.63458,-1.1857
+All traits,lab: Systolic blood pressure (millimeter mercury column),0.014979,0.54291,-2.6945
+All traits,survey: Overall Health: Outside Travel 6 Month = Outside Travel 6 Month: No,0.01433,0.53351,0.32663
+All traits,survey: Overall Health: Medical Form Confidence = Medical Form Confidence: A Little Bit,0.014088,0.44446,-0.5856
+All traits,survey: Overall Health: Social Satisfaction = Social Satisfaction: Good,0.012937,0.26256,-2.3271
+All traits,survey: Education Level: Highest Grade = Highest Grade: Nine Through Eleven,0.012737,0.87282,-2.2838
+All traits,scored: Employment: Employment Status,0.011495,0.84891,0.62173
+All traits,survey: Recreational Drug Use: Which Drugs Used = Which Drugs Used: Sedatives Use,-0.011042,-0.52027,0.65548
+All traits,survey: Recreational Drug Use: Which Drugs Used = Which Drugs Used: Prescription Stimulants Use,-0.010955,-0.58591,1.3293
+All traits,survey: Overall Health: Health Material Assistance = Health Material Assistance: Sometimes,0.0087982,0.60882,-1.142
+All traits,scored: Marital Status: Current Marital Status,0.0086351,-0.67533,0.45165
+All traits,scored: Overall Health: General Quality,-0.0086317,0.27296,-1.6899
+All traits,survey: Overall Health: Difficult Understand Info = Difficult Understand Info: Often,0.0080715,0.31119,0.53723
+All traits,scored: Overall Health: Health Material Assistance,-0.0079729,-0.79506,2.0361
+All traits,scored: Overall Health: Everyday Activities,-0.0073444,-0.56926,1.0851
+All traits,survey: Overall Health: General Quality = General Quality: Very Good,-0.0073207,-0.36544,1.7594
+All traits,survey: Overall Health: Difficult Understand Info = Difficult Understand Info: Always,0.0070363,0.37873,-2.48
+All traits,scored: Health Insurance: Insurance Type Update,0.0066733,0.86924,-1.0996
+All traits,survey: Recreational Drug Use: Which Drugs Used = Which Drugs Used: Prescription Opioids Use,0.0058652,-0.39488,-1.5455
+All traits,scored: Overall Health: Medical Form Confidence,-0.0052837,-0.63482,0.25721
+All traits,survey: Overall Health: General Physical Health = General Physical Health: Very Good,-0.0049216,-0.33181,-0.75477
+All traits,survey: Electronic Smoking: Electric Smoke Participant = Electric Smoke Participant: No,0.0045296,0.42121,0.16274
+All traits,survey: Overall Health: Everyday Activities = Everyday Activities: A Little,-0.0042254,0.31995,0.10613
+All traits,survey: Overall Health: Medical Form Confidence = Medical Form Confidence: Somewhat,-0.0041045,0.39977,1.0639
+All traits,survey: Overall Health: General Health = General Health: Very Good,0.0038218,-0.35597,0.15735
+All traits,survey: Overall Health: Everyday Activities = Everyday Activities: Moderately,0.0034466,0.26113,-0.36822
+All traits,survey: Education Level: Highest Grade = Highest Grade: Twelve Or GED,-0.0022139,0.94646,-0.23582
+All traits,survey: Overall Health: Health Material Assistance = Health Material Assistance: Often,-0.0017328,0.26878,0.58249
+All traits,survey: Overall Health: Health Material Assistance = Health Material Assistance: Always,0.0015388,0.39898,-2.3692
+All traits,survey: Active Duty: Active Duty Serve Status = Active Duty Serve Status: No,-0.00066292,0.30298,0.56842
+All traits,survey: Marital Status: Current Marital Status = Current Marital Status: Divorced,0.00047976,-0.27668,0.84667
+All traits,scored: Overall Health: General Health,0.00044824,0.3305,-1.3232
+All traits,scored: Overall Health: Difficult Understand Info,-0.00035551,-0.80108,2.5043
+All traits,survey: Overall Health: Medical Form Confidence = Medical Form Confidence: Not At All,0.00032633,0.34864,-3.2905
+All traits,scored: Living Situation: How Many Living Years,-0.00012355,0.3442,0.20755

@@ -1,0 +1,10 @@
+ancestry,sample,what,estimate,se,share_of_income_slope,se_share
+AFR,unrelated people,income,-1.78867,0.05917,1.0,
+AFR,unrelated people,the place's part (mean income of the area),-0.51064,0.02324,0.28549,
+AFR,unrelated people,the person's part (income minus the area's mean),-1.27803,0.05514,0.71451,
+AFR,between siblings,income,2.66207,1.04973,1.0,0.0
+AFR,between siblings,the place's part (mean income of the area),0.18996,0.27283,0.07136,0.10923
+AFR,between siblings,the person's part (income minus the area's mean),2.47212,1.11663,0.92864,0.10923
+AFR,unrelated people,standing within the area (0 lowest to 1 highest),-0.3566,0.01626,,
+AFR,between siblings,standing within the area (0 lowest to 1 highest),1.10686,0.40885,,
+AFR,between siblings,income predicted from the siblings' difference in the area's median income,0.24906,0.09132,0.07827,

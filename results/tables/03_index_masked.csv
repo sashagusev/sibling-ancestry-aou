@@ -1,0 +1,3 @@
+name,traits_in_set,traits_passing_in_training_half,traits_in_index,ridge_penalty,r_held_out,b_population,se_population,b_siblings,se_siblings,p_siblings_sign_flips,p_siblings_against_population,ratio,se_ratio,p_ratio_against_zero,p_ratio_against_one,min_coverage
+All except education and income and zip-code area measures,76,43,31,10000,0.11818,1.4747,0.063154,-2.0527,1.0452,0.049048,0.00075566,-1.392,0.70881,0.049546,0.000739,0.8
+All traits,114,75,56,100,0.18492,2.3074,0.063293,-1.9411,0.79787,0.019399,1.1073e-07,-0.84128,0.34579,0.014978,1.0104e-07,0.8

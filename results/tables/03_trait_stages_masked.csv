@@ -1,0 +1,31 @@
+source,stage,traits
+area measures,large enough (notebook 2),7
+diagnoses,large enough (notebook 2),529
+measurements,large enough (notebook 2),59
+survey answers,large enough (notebook 2),630
+scored questions,large enough (notebook 2),117
+area measures,after pruning,7
+diagnoses,after pruning,367
+measurements,after pruning,43
+survey answers,after pruning,444
+scored questions,after pruning,103
+area measures,tested against ancestry,7
+area measures,significant after Bonferroni,6
+scored questions,tested against ancestry,103
+scored questions,significant after Bonferroni,53
+measurements,tested against ancestry,43
+measurements,significant after Bonferroni,20
+survey answers,tested against ancestry,444
+survey answers,significant after Bonferroni,133
+diagnoses,tested against ancestry,367
+diagnoses,significant after Bonferroni,41
+area measures,with a sibling slope,6
+scored questions,with a sibling slope,53
+measurements,with a sibling slope,20
+survey answers,with a sibling slope,132
+diagnoses,with a sibling slope,41
+area measures,kept: design standard error at most 2,6
+scored questions,kept: design standard error at most 2,19
+measurements,kept: design standard error at most 2,3
+survey answers,kept: design standard error at most 2,51
+diagnoses,kept: design standard error at most 2,35

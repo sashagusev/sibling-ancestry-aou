@@ -1,0 +1,2 @@
+locus,trait,label,site_distance_mb,b_population,se_population,b_within,se_within,ratio,se_ratio,p_within_against_population,z_within,known_direction,sibling_slope_has_known_sign
+ACKR1 (Duffy-null),"white blood cell count, log",White blood cell count,0.01023,-0.65293,0.01024,-0.52422,0.10537,0.80288,0.16187,0.22408,-4.97522,-,True

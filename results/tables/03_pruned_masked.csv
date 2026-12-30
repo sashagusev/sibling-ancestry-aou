@@ -1,0 +1,379 @@
+trait,kept_instead,r
+scored: How often do you find strength and comfort in your religion?,scored: How often do you feel God's (or a higher power's) presence?,0.712
+"scored: Within the past 12 months, were you worried whether the food you had bought just didn't last and you didn't have money to get more?","scored: Within the past 12 months, were you worried whether your food would run out before you got money to buy more?",0.802
+scored: How much you agree or disagree that there are lot of abandoned buildings in your neighborhood?,scored: How much you agree or disagree that vandalism is common in your neighborhood?,0.707
+scored: How much you agree or disagree that there is too much drug use in your neighborhood?,scored: How much you agree or disagree that there is a lot of crime in your neighborhood?,0.795
+scored: Overall Health: General Physical Health,scored: Overall Health: General Health,0.775
+scored: How often are you treated with less respect than other people when you go to a doctor's office or other health care provider?,scored: How often are you treated with less courtesy than other people when you go to a doctor's office or other health care provider?,0.896
+scored: How often do you receive poorer service than others when you go to a doctor's office or other health care provider?,scored: How often are you treated with less courtesy than other people when you go to a doctor's office or other health care provider?,0.801
+"scored: In your day-to-day life, how often are you treated with less respect than other people?","scored: In your day-to-day life, how often are you treated with less courtesy than other people?",0.847
+scored: How often do you have someone to take you to the doctor if you need it?,scored: How often do you have someone to help you if you were confined to bed?,0.797
+scored: How often do you have someone to prepare your meals if you were unable to do it yourself?,scored: How often do you have someone to help you if you were confined to bed?,0.808
+scored: How often do you have someone to help you with daily chores if you were sick?,scored: How often do you have someone to help you if you were confined to bed?,0.809
+scored: How often do you have someone who understands your problems?,scored: How often do you have someone to turn to for suggestions about how to deal with a personal problem?,0.838
+scored: How often do you feel isolated from others?,scored: How often do you feel left out?,0.74
+scored: Yes None: Menstrual Stopped Reason,scored: Overall Health: Hysterectomy History,-0.858
+lab: Body mass index (BMI) [Ratio] (kilogram per square meter),lab: Body weight (kilogram),0.865
+"lab: Computed diastolic blood pressure, mean of 2nd and 3rd measures (millimeter mercury column)",lab: Diastolic blood pressure (millimeter mercury column),0.882
+"lab: Computed systolic blood pressure, mean of 2nd and 3rd measures (millimeter mercury column)",lab: Systolic blood pressure (millimeter mercury column),0.89
+"lab: Computed heart rate, mean of 2nd and 3rd measures (per minute)",lab: Heart rate (per minute),0.879
+lab: Adult Waist Circumference Protocol (centimeter),lab: Body weight (kilogram),0.812
+"lab: Computed waist circumference, mean of closest two measures (centimeter)",lab: Body weight (kilogram),0.812
+lab: PhenX - hip circumference protocol 020801 (centimeter),lab: Body weight (kilogram),0.792
+"lab: Computed hip circumference, mean of closest two measures (centimeter)",lab: Body weight (kilogram),0.792
+survey: Overall Health: Everyday Activities = Everyday Activities: Completely,scored: Overall Health: Everyday Activities,0.931
+survey: Smoking: 100 Cigs Lifetime = 100 Cigs Lifetime: Yes,survey: Smoking: 100 Cigs Lifetime = 100 Cigs Lifetime: No,-1.0
+lab: MCH [Entitic mass] by Automated count (picogram),lab: MCV [Entitic volume] by Automated count (femtoliter),0.927
+survey: Overall Health: Health Material Assistance = Health Material Assistance: Never,scored: Overall Health: Health Material Assistance,0.97
+lab: Hematocrit [Volume Fraction] of Blood by Automated count (percent),lab: Hemoglobin [Mass/volume] in Blood (gram per liter),0.935
+survey: Health Insurance: Insurance Type Update = Insurance Type Update: Medicaid,scored: Health Insurance: Insurance Type Update,0.858
+survey: Recreational Drug Use: Which Drugs Used = Which Drugs Used: Marijuana Use,scored: Recreational Drug Use: Which Drugs Used,-0.74
+survey: Overall Health: Medical Form Confidence = Medical Form Confidence: Extremely,scored: Overall Health: Medical Form Confidence,0.967
+survey: Home Own: Current Home Own = Current Home Own: Rent,scored: Home Own: Current Home Own,-0.767
+survey: Overall Health: Difficult Understand Info = Difficult Understand Info: Never,scored: Overall Health: Difficult Understand Info,0.982
+survey: Employment: Employment Status = Employment Status: Employed For Wages,scored: Employment: Employment Status,-0.778
+survey: Recreational Drug Use: Which Drugs Used = Which Drugs Used: None Of These Drugs,scored: Recreational Drug Use: Which Drugs Used,0.799
+lab: Neutrophils/100 leukocytes in Blood by Automated count (percent),lab: Lymphocytes/100 leukocytes in Blood by Automated count (percent),-0.846
+survey: Cigar Smoking: Cigar Smoke Participant = Cigar Smoke Participant: Yes,survey: Cigar Smoking: Cigar Smoke Participant = Cigar Smoke Participant: No,-1.0
+lab: Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma (unit per liter),lab: Aspartate aminotransferase [Enzymatic activity/volume] in Serum or Plasma (unit per liter),0.706
+survey: Alcohol: 6 or More Drinks Occurrence = 6 or More Drinks Occurrence: Never In Last Year,scored: Alcohol: 6 or More Drinks Occurrence,0.889
+survey: Income: Annual Income = Annual Income: less 10k,scored: Income: Annual Income,0.749
+dx: Pain in joint [MS_713.3],dx: Symptoms related to joints [MS_713],0.99
+dx: Hypertension [CV_401],dx: Essential hypertension [CV_401.1],0.987
+survey: Living Situation: Stable House Concern = Stable House Concern: Yes,survey: Living Situation: Stable House Concern = Stable House Concern: No,-1.0
+lab: Eosinophils [#/volume] in Blood by Automated count (thousand per microliter),lab: Eosinophils/100 leukocytes in Blood by Automated count (percent),0.748
+survey: Overall Health: General Health = General Health: Fair,scored: Overall Health: General Health,0.714
+survey: Overall Health: Average Fatigue 7 Days = Average Fatigue 7 Days: None,scored: Overall Health: Average Fatigue 7 Days,0.74
+survey: Overall Health: Emotional Problem 7 Days = Emotional Problem 7 Days: Never,scored: Overall Health: Emotional Problem 7 Days,0.743
+lab: Cholesterol in LDL [Mass/volume] in Serum or Plasma by calculation (milligram per deciliter),lab: Cholesterol [Mass/volume] in Serum or Plasma (milligram per deciliter),0.811
+lab: Neutrophils [#/volume] in Blood by Automated count (thousand per microliter),lab: Leukocytes [#/volume] in Blood by Automated count (thousand per microliter),0.743
+survey: Overall Health: Menstrual Stopped = Menstrual Stopped: Periods Havent Stopped,survey: Overall Health: Menstrual Stopped = Menstrual Stopped: Yes None,-0.913
+dx: Obesity [EM_236.1],dx: Overweight and obesity [EM_236],0.946
+survey: Health Insurance: Insurance Type Update = Insurance Type Update: Employer Or Union,scored: Health Insurance: Insurance Type Update,-0.862
+survey: Home Own: Current Home Own = Current Home Own: Own,scored: Home Own: Current Home Own,0.957
+survey: Living Situation: How Many Living Years = How Many Living Years: less 1,scored: Living Situation: How Many Living Years,0.728
+survey: Employment: Employment Status = Employment Status: Unable To Work,scored: Employment: Employment Status,0.762
+dx: Pain in limb [SS_809.3],dx: Pain [SS_809],0.848
+survey: Marital Status: Current Marital Status = Current Marital Status: Married,scored: Marital Status: Current Marital Status,0.952
+survey: Smoking: Smoke Frequency = Smoke Frequency: Every Day,scored: Smoking: Smoke Frequency,-0.722
+survey: Alcohol: Average Daily Drink Count = Average Daily Drink Count: 1 or 2,scored: Alcohol: Average Daily Drink Count,0.962
+dx: Viral infections [ID_089.2],dx: Infections [ID_089],0.791
+dx: Type 2 diabetes [EM_202.2],dx: Diabetes mellitus [EM_202],0.989
+survey: Alcohol: Alcohol Participant = Alcohol Participant: Yes,survey: Alcohol: Alcohol Participant = Alcohol Participant: No,-1.0
+dx: Chronic pain [SS_809.2],dx: Pain [SS_809],0.714
+survey: Can't Afford Care: Worried About Paying = Worried About Paying: Not At All Worried,scored: Can't Afford Care: Worried About Paying,-0.897
+dx: Low back pain [MS_718.4],dx: Back pain [MS_718],0.778
+survey: Hookah Smoking: Hookah Smoke Participant = Hookah Smoke Participant: Yes,survey: Hookah Smoking: Hookah Smoke Participant = Hookah Smoke Participant: No,-1.0
+survey: Electronic Smoking: Electric Smoke Participant = Electric Smoke Participant: Yes,survey: Electronic Smoking: Electric Smoke Participant = Electric Smoke Participant: No,-1.0
+dx: Current tobacco use and nicotine dependence [MB_282.1],dx: Nicotine dependence (current and history of) [MB_282],0.897
+lab: Body weight Measured (kilogram),lab: Body weight (kilogram),0.959
+dx: Dyspnea [Shortness of breath] [RE_488.1],dx: Abnormalities of breathing [RE_488],0.917
+survey: Disability: Walking Climbing = Walking Climbing: No,scored: Disability: Walking Climbing,0.966
+dx: Cough [RE_499.1],dx: Other symptoms and disorders of the respiratory system [RE_499],0.99
+survey: Yes None: Menstrual Stopped Reason = Menstrual Stopped Reason: Natural Menopause,scored: Overall Health: Hysterectomy History,0.748
+survey: Smoking: Smoke Frequency = Smoke Frequency: Not At All,scored: Smoking: Smoke Frequency,0.918
+survey: Disability: Walking Climbing = Walking Climbing: Yes,scored: Disability: Walking Climbing,-0.948
+survey: Overall Health: Hysterectomy History = Hysterectomy History: No,scored: Overall Health: Hysterectomy History,0.985
+dx: Acute upper respiratory infection [RE_460.1],dx: Respiratory infection [RE_460],0.957
+"survey: How much do you know about illnesses or health problems for your parents, grandparents, brothers, sisters, and/or children? = How much do you know about illnesses or health problems for your parents, grandparents, brothers, sisters, and/or children? - Some","scored: How much do you know about illnesses or health problems for your parents, grandparents, brothers, sisters, and/or children?",-0.946
+dx: Major depressive disorder [MB_286.2],dx: Mood [affective] disorders [MB_286],0.84
+survey: How often do you feel that you can find companionship when you want it? = Often,scored: How often do you feel that you can find companionship when you want it?,0.987
+survey: How often do you feel that you are unhappy being so withdrawn? = Never,scored: How often do you feel that you are unhappy being so withdrawn?,0.952
+survey: Overall Health: Hysterectomy History = Hysterectomy History: Yes,scored: Overall Health: Hysterectomy History,-0.971
+survey: What is the main type of housing in your neighborhood? = Detached single-family housing,scored: What is the main type of housing in your neighborhood?,0.987
+survey: Health Advice: Spoken To Medical Specialist = Spoken To Medical Specialist: Yes,survey: Health Advice: Spoken To Medical Specialist = Spoken To Medical Specialist: No,-1.0
+dx: Disorders of mineral metabolism and mineral deficiencies [EM_247],dx: Anemia [BI_164],0.703
+survey: How much you agree or disagree that there is a lot of graffiti in your neighborhood? = Strongly disagree,scored: How much you agree or disagree that there is a lot of graffiti in your neighborhood?,0.985
+survey: How much you agree or disagree that you are always having trouble with your neighbors? = Strongly disagree,scored: How much you agree or disagree that you are always having trouble with your neighbors?,0.994
+survey: Have you ever been diagnosed with the following conditions? Select all that apply. = Have you ever been diagnosed with the following conditions? - I have/have had no infectious disease,scored: Have you ever been diagnosed with the following conditions? Select all that apply.,0.801
+survey: Health Advice: Asked For Opinion = Asked For Opinion: Always,scored: Health Advice: Asked For Opinion,0.977
+survey: Health Advice: Ease of Understanding = Ease of Understanding: Always,scored: Health Advice: Ease of Understanding,0.99
+survey: Insurance: Health Insurance = Health Insurance: Yes,survey: Insurance: Health Insurance = Health Insurance: No,-1.0
+survey: How much you agree or disagree that there are lot of abandoned buildings in your neighborhood? = Strongly disagree,scored: How much you agree or disagree that vandalism is common in your neighborhood?,0.704
+survey: How much you agree or disagree that people in your neighborhood take good care of their houses and apartments? = Agree,scored: How much you agree or disagree that people in your neighborhood take good care of their houses and apartments?,-0.728
+"survey: In your day-to-day life, how often do people act as if they think you are dishonest? = Never","scored: In your day-to-day life, how often do people act as if they think you are dishonest?",0.974
+survey: Yes None: Menstrual Stopped Reason = Menstrual Stopped Reason: Surgery,scored: Overall Health: Hysterectomy History,-0.873
+"survey: It is within a 10-15 minute walk to a transit stop (such as bus, train, trolley, or tram) from my home. Would you say that you... = Strongly agree","scored: It is within a 10-15 minute walk to a transit stop (such as bus, train, trolley, or tram) from my home. Would you say that you...",-0.792
+dx: Rhinitis and nasal congestion [RE_463],dx: Allergy [SS_840],0.771
+dx: Vitamin D deficiency [EM_232.4],dx: Vitamin deficiencies [EM_232],0.948
+survey: Health Advice: Spoken To Nurse Practitioner = Spoken To Nurse Practitioner: Yes,survey: Health Advice: Spoken To Nurse Practitioner = Spoken To Nurse Practitioner: No,-1.0
+survey: How often do you feel like a doctor or nurse is not listening to what you were saying. when you go to a doctor's office or other health care provider? = Never,scored: How often do you feel like a doctor or nurse is not listening to what you were saying. when you go to a doctor's office or other health care provider?,0.962
+survey: How often do you feel that there is no one you can turn to? = Never,scored: How often do you feel that there is no one you can turn to?,0.973
+survey: Health Advice: Spoken To Dentist or Orthodontist = Spoken To Dentist or Orthodontist: Yes,survey: Health Advice: Spoken To Dentist or Orthodontist = Spoken To Dentist or Orthodontist: No,-1.0
+survey: How often do you feel that you are an outgoing person? = Often,scored: How often do you feel that you are an outgoing person?,0.983
+survey: How often are you treated with less respect than other people when you go to a doctor's office or other health care provider? = Never,scored: How often are you treated with less courtesy than other people when you go to a doctor's office or other health care provider?,0.872
+survey: How often does a doctor or nurse act as if he or she thinks you are not smart when you go to a doctor's office or other health care provider? = Never,scored: How often does a doctor or nurse act as if he or she thinks you are not smart when you go to a doctor's office or other health care provider?,0.986
+"survey: In your day-to-day life, how often are you called names or insulted? = Never","scored: In your day-to-day life, how often are you called names or insulted?",0.966
+survey: How often are you treated with less courtesy than other people when you go to a doctor's office or other health care provider? = Never,scored: How often are you treated with less courtesy than other people when you go to a doctor's office or other health care provider?,0.969
+dx: Sleep apnea [NS_333.1],dx: Sleep disorders [NS_333],0.804
+survey: How much you agree or disagree that there are too many people hanging around on the streets near your home? = Strongly disagree,scored: How much you agree or disagree that there are too many people hanging around on the streets near your home?,0.992
+survey: Health Advice: Spoken To Eye Doctor = Spoken To Eye Doctor: Yes,survey: Health Advice: Spoken To Eye Doctor = Spoken To Eye Doctor: No,-1.0
+survey: Disability: Difficulty Concentrating = Difficulty Concentrating: No,scored: Disability: Difficulty Concentrating,0.996
+survey: How often do you receive poorer service than others when you go to a doctor's office or other health care provider? = Never,scored: How often are you treated with less courtesy than other people when you go to a doctor's office or other health care provider?,0.78
+survey: How often do you have someone to love and make you feel wanted? = All of the time,scored: How often do you have someone to love and make you feel wanted?,0.949
+survey: Active Duty: Active Duty Serve Status = Active Duty Serve Status: Yes,survey: Active Duty: Active Duty Serve Status = Active Duty Serve Status: No,-1.0
+survey: How much you agree or disagree that vandalism is common in your neighborhood? = Strongly disagree,scored: How much you agree or disagree that vandalism is common in your neighborhood?,0.995
+survey: How much you agree or disagree that you are always having trouble with your neighbors? = Disagree,scored: How much you agree or disagree that you are always having trouble with your neighbors?,-0.885
+survey: How often does a doctor or nurse act as if he or she is better than you when you go to a doctor's office or other health care provider? = Never,scored: How often does a doctor or nurse act as if he or she is better than you when you go to a doctor's office or other health care provider?,0.989
+survey: The Basics: Sexual Orientation = Sexual Orientation: Straight,scored: The Basics: Sexual Orientation,0.982
+survey: How often do you have someone to take you to the doctor if you need it? = All of the time,scored: How often do you have someone to help you if you were confined to bed?,0.747
+dx: Obstructive sleep apnea [NS_333.11],dx: Sleep disorders [NS_333],0.763
+"survey: In your day-to-day life, how often do people act as if they think you are not smart? = Never","scored: In your day-to-day life, how often do people act as if they think you are not smart?",0.944
+survey: How much you agree or disagree that there is a lot of graffiti in your neighborhood? = Disagree,scored: How much you agree or disagree that there is a lot of graffiti in your neighborhood?,-0.753
+survey: How often do you feel left out? = Never,scored: How often do you feel left out?,0.9
+survey: There are sidewalks on most of the streets in my neighborhood. Would you say that you... = Strongly agree,scored: There are sidewalks on most of the streets in my neighborhood. Would you say that you...,0.972
+survey: How often do you have someone to turn to for suggestions about how to deal with a personal problem? = All of the time,scored: How often do you have someone to turn to for suggestions about how to deal with a personal problem?,0.936
+"survey: There are facilities to bicycle in or near my neighborhood, such as special lanes, separate paths or trails, or shared use paths for cycles and pedestrians. Would you say that you... = Strongly agree","scored: There are facilities to bicycle in or near my neighborhood, such as special lanes, separate paths or trails, or shared use paths for cycles and pedestrians. Would you say that you...",0.949
+dx: Allergies related to other diseases/symptoms [SS_840.8],dx: Allergy [SS_840],0.824
+"survey: How much do you know about illnesses or health problems for your parents, grandparents, brothers, sisters, and/or children? = How much do you know about illnesses or health problems for your parents, grandparents, brothers, sisters, and/or children? - A lot","scored: How much do you know about illnesses or health problems for your parents, grandparents, brothers, sisters, and/or children?",0.941
+survey: Insurance: Healthcare Coverage = Healthcare Coverage: About The Same,scored: Insurance: Healthcare Coverage,-0.939
+survey: How often do you have someone to prepare your meals if you were unable to do it yourself? = All of the time,scored: How often do you have someone to help you if you were confined to bed?,0.755
+dx: Chronic kidney disease [GU_582.2],dx: Renal failure [GU_582],0.881
+survey: Disability: Difficulty Concentrating = Difficulty Concentrating: Yes,scored: Disability: Difficulty Concentrating,-0.943
+dx: Nausea [GI_528.1],dx: Nausea and vomiting [GI_528],0.972
+survey: Overall Health: Ovary Removal History = Ovary Removal History: No,scored: Overall Health: Ovary Removal History,0.982
+survey: How often do you feel lack companionship? = Never,scored: How often do you feel lack companionship?,0.925
+dx: Constipation [GI_529.5],dx: Symptoms involving digestive system [GI_529],0.792
+"survey: My neighborhood has several free or low-cost recreation facilities, such as parks, walking trails, bike paths, recreation centers, playgrounds, public swimming pools, etc. Would you say that you... = Strongly agree","scored: My neighborhood has several free or low-cost recreation facilities, such as parks, walking trails, bike paths, recreation centers, playgrounds, public swimming pools, etc. Would you say that you...",0.985
+"survey: In your day-to-day life, how often do you receive poorer service than other people at restaurants or stores? = Never","scored: In your day-to-day life, how often do you receive poorer service than other people at restaurants or stores?",0.959
+survey: Smoking: Serious Quit Attempt = Serious Quit Attempt: No Attempt Quit Smoking,survey: Smoking: Serious Quit Attempt = Serious Quit Attempt: Attempt Quit Smoking,-1.0
+dx: Psychoactive substance abuse [MB_280.8],dx: Psychoactive substance related disorders [MB_280],0.866
+survey: How often do you feel God's (or a higher power's) presence? = Many times a day,scored: How often do you feel God's (or a higher power's) presence?,0.884
+survey: How often do you have someone to help you if you were confined to bed? = All of the time,scored: How often do you have someone to help you if you were confined to bed?,0.934
+survey: How often do you have someone to have a good time with? = All of the time,scored: How often do you have someone to have a good time with?,0.928
+survey: How much you agree or disagree that there is too much drug use in your neighborhood? = Strongly disagree,scored: How much you agree or disagree that there is a lot of crime in your neighborhood?,0.78
+survey: How much you agree or disagree that your neighborhood is noisy? = Strongly disagree,scored: How much you agree or disagree that your neighborhood is noisy?,0.982
+survey: Health Advice: Ease of Understanding = Ease of Understanding: Most Of The Time,scored: Health Advice: Ease of Understanding,-0.733
+dx: Allergic rhinitis [RE_463.2],dx: Allergy [SS_840],0.786
+survey: How often do you have someone to help you with daily chores if you were sick? = All of the time,scored: How often do you have someone to help you if you were confined to bed?,0.747
+"survey: Within the past 12 months, were you worried whether your food would run out before you got money to buy more? = Never true","scored: Within the past 12 months, were you worried whether your food would run out before you got money to buy more?",0.965
+survey: How much you agree or disagree that there is a lot of crime in your neighborhood? = Strongly disagree,scored: How much you agree or disagree that there is a lot of crime in your neighborhood?,0.978
+survey: How often do you feel that you are spiritually touched by the beauty of creation? = Many times a day,scored: How often do you feel that you are spiritually touched by the beauty of creation?,0.917
+dx: Spondylosis [MS_715.1],dx: Other non-inflammatory spondylopathy [MS_715],0.943
+"survey: In your day-to-day life, how often are you threatened or harassed? = Never","scored: In your day-to-day life, how often are you threatened or harassed?",0.977
+"survey: In your day-to-day life, how often are you treated with less respect than other people? = Never","scored: In your day-to-day life, how often are you treated with less courtesy than other people?",0.795
+"survey: In the last month, how often have you felt confident about your ability to handle your personal problems? = Very Often [sdoh_cpss_4=sdoh_54]","scored: In the last month, how often have you felt confident about your ability to handle your personal problems?",0.803
+survey: The crime rate in my neighborhood makes it unsafe to go on walks at night. Would you say that you... = Strongly disagree,scored: The crime rate in my neighborhood makes it unsafe to go on walks at night. Would you say that you...,0.916
+survey: Health Advice: Spoken To Mental Health Professional = Spoken To Mental Health Professional: Yes,survey: Health Advice: Spoken To Mental Health Professional = Spoken To Mental Health Professional: No,-1.0
+dx: Mineral deficiencies [EM_247.8],dx: Deficiency anemias [BI_160],0.949
+survey: How often do you desire to be closer to or in union with God (or a higher power)? = Many times a day,scored: How often do you desire to be closer to or in union with God (or a higher power)?,0.962
+survey: Health Advice: Respected By Provider = Respected By Provider: Always,scored: Health Advice: Respected By Provider,0.986
+dx: Iron deficiency [EM_247.88],dx: Deficiency anemias [BI_160],0.951
+"survey: In your day-to-day life, how often are you treated with less courtesy than other people? = Never","scored: In your day-to-day life, how often are you treated with less courtesy than other people?",0.939
+survey: Decide Receive Results: Help Sort Out = Help Sort Out: Yes,survey: Decide Receive Results: Help Sort Out = Help Sort Out: No,-1.0
+"survey: In the last month, how often have you found that you could not cope with all the things that you had to do? = Never [sdoh_cpss_6=sdoh_20]","scored: In the last month, how often have you found that you could not cope with all the things that you had to do?",0.882
+"survey: How often do you feel God's (or a higher power's) love for you, directly or through others? = Many times a day","scored: How often do you feel God's (or a higher power's) love for you, directly or through others?",0.854
+"survey: In your day-to-day life, how often do people act as if they're better than you are? = Never","scored: In your day-to-day life, how often do people act as if they're better than you are?",0.926
+"survey: Many shops, stores, markets or other places to buy things I need are within easy walking distance of my home. Would you say that you... = Strongly agree","scored: Many shops, stores, markets or other places to buy things I need are within easy walking distance of my home. Would you say that you...",0.942
+survey: How often do you have someone who understands your problems? = All of the time,scored: How often do you have someone to turn to for suggestions about how to deal with a personal problem?,0.742
+"dx: Benign neoplasm of colon, rectum, anus and anal canal [CA_136.4]",dx: Benign neoplasm of the digestive organs [CA_136],0.988
+dx: Iron deficiency anemia [BI_160.1],dx: Deficiency anemias [BI_160],0.966
+dx: Microcytic anemia [BI_164.1],dx: Deficiency anemias [BI_160],0.965
+dx: Intervertebral disc disorder [MS_716],dx: Other non-inflammatory spondylopathy [MS_715],0.701
+"survey: In the last month, how often have you been able to control irritations in your life? = Sometimes [sdoh_cpss_7=sdoh_22]","scored: In the last month, how often have you been able to control irritations in your life?",-0.745
+survey: Can't Afford Care: Dental Care = Can't Afford Dental Care: Yes,survey: Can't Afford Care: Dental Care = Can't Afford Dental Care: No,-1.0
+"survey: Within the past 12 months, were you worried whether the food you had bought just didn't last and you didn't have money to get more? = Never true","scored: Within the past 12 months, were you worried whether your food would run out before you got money to buy more?",0.777
+dx: Cellulitis and abscess [DE_660.6],dx: Infection of the skin [DE_660],0.757
+survey: Think about the place you live. Do you have problems with any of the following? Select all that apply. = None of the above,scored: Think about the place you live. Do you have problems with any of the following? Select all that apply.,0.885
+dx: Vomiting [GI_528.2],dx: Nausea and vomiting [GI_528],0.901
+dx: Atherosclerosis [ASCVD] [CV_436],dx: Ischemic heart disease [CV_404],0.885
+survey: How often are you treated with less respect than other people when you go to a doctor's office or other health care provider? = Rarely,survey: How often are you treated with less courtesy than other people when you go to a doctor's office or other health care provider? = Rarely,0.778
+survey: How often do you feel that people are around you but not with you? = Never,scored: How often do you feel that people are around you but not with you?,0.901
+dx: Benign neoplasm of the colon [CA_136.41],dx: Benign neoplasm of the digestive organs [CA_136],0.977
+survey: How much you agree or disagree that people in your neighborhood take good care of their houses and apartments? = Strongly agree,scored: How much you agree or disagree that people in your neighborhood take good care of their houses and apartments?,0.969
+survey: How much you agree or disagree that your neighborhood is clean? = Strongly agree,scored: How much you agree or disagree that your neighborhood is clean?,0.976
+dx: Fungal infection of the skin [DE_660.1],dx: Fungal infections [ID_089.3],0.832
+"survey: In the last month, how often have you felt that you were unable to control the important things in your life? = Never [sdoh_cpss_2=sdoh_20]","scored: In the last month, how often have you felt that you were unable to control the important things in your life?",0.839
+survey: Can't Afford Care: Prescription Medicines = Can't Afford Prescription Medicines: Yes,survey: Can't Afford Care: Prescription Medicines = Can't Afford Prescription Medicines: No,-1.0
+"dx: Inflammatory disease of cervix, vagina, and vulva [GU_614.5]",dx: Inflammatory diseases of female pelvic organs [GU_614],0.978
+survey: Disability: Errands Alone = Errands Alone: No,scored: Disability: Errands Alone,0.995
+dx: Acute kidney failure [GU_582.1],dx: Renal failure [GU_582],0.769
+dx: Hyperglyceridemia [EM_239.2],dx: Hypercholesterolemia [EM_239.1],0.732
+"survey: In the last month, how often have you felt confident about your ability to handle your personal problems? = Sometimes [sdoh_cpss_4=sdoh_22]","scored: In the last month, how often have you felt confident about your ability to handle your personal problems?",-0.716
+dx: Pure hypercholesterolemia [EM_239.11],dx: Hypercholesterolemia [EM_239.1],0.764
+survey: Health Advice: Respected By Provider = Respected By Provider: Most Of The Time,scored: Health Advice: Respected By Provider,-0.82
+dx: Coronary atherosclerosis [Atherosclerotic heart disease] [CV_404.2],dx: Ischemic heart disease [CV_404],0.931
+"survey: In the last month, how often have you been able to control irritations in your life? = Very Often [sdoh_cpss_7=sdoh_54]","scored: In the last month, how often have you been able to control irritations in your life?",0.779
+dx: Dermatophytosis [DE_660.12],dx: Fungal infections [ID_089.3],0.779
+"survey: Health Advice: Spoken To Physical Therapist, Speech Therapist, Respiratory Therapist, Audiologist, or Occupational Therapist = Spoken To PT, ST, RT, Audiologist or OT: Yes","survey: Health Advice: Spoken To Physical Therapist, Speech Therapist, Respiratory Therapist, Audiologist, or Occupational Therapist = Spoken To PT, ST, RT, Audiologist or OT: No",-1.0
+dx: Mixed hyperlipidemia [EM_239.3],dx: Hypercholesterolemia [EM_239.1],0.743
+"survey: In the last month, how often have you felt that you were on top of things? = Very Often [sdoh_cpss_8=sdoh_54]","scored: In the last month, how often have you felt that you were on top of things?",0.768
+survey: Can't Afford Care: Lower Cost Rx To Save Money = Lower Cost Rx To Save Money: Yes,survey: Can't Afford Care: Lower Cost Rx To Save Money = Lower Cost Rx To Save Money: No,-1.0
+survey: Disability: Blind = Blind: Yes,survey: Disability: Blind = Blind: No,-0.962
+survey: Disability: Errands Alone = Errands Alone: Yes,scored: Disability: Errands Alone,-0.951
+survey: How often are you treated with less respect than other people when you go to a doctor's office or other health care provider? = Sometimes,survey: How often are you treated with less courtesy than other people when you go to a doctor's office or other health care provider? = Sometimes,0.792
+survey: Health Advice: Place for Health Advice = Place for Health Advice: Yes,scored: Health Advice: Place for Health Advice,-0.952
+survey: Delayed Medical Care: Had To Pay Out Of Pocket = Delayed Care Due to Had To Pay Out Of Pocket: Yes,survey: Delayed Medical Care: Had To Pay Out Of Pocket = Delayed Care Due to Had To Pay Out Of Pocket: No,-1.0
+survey: How much you agree or disagree that your neighborhood is safe? = Strongly agree,scored: How much you agree or disagree that your neighborhood is safe?,0.928
+survey: Delayed Medical Care: Transportation = Delayed Care Due to Transportation: Yes,survey: Delayed Medical Care: Transportation = Delayed Care Due to Transportation: No,-1.0
+survey: Smokeless Tobacco: Smokeless Tobacco Participant = Smokeless Tobacco Participant: Yes,survey: Smokeless Tobacco: Smokeless Tobacco Participant = Smokeless Tobacco Participant: No,-1.0
+dx: Acute Pharyngitis [RE_465.1],dx: Pharyngitis [RE_465],0.997
+survey: Can't Afford Care: Eyeglasses = Can't Afford Eyeglasses: Yes,survey: Can't Afford Care: Eyeglasses = Can't Afford Eyeglasses: No,-1.0
+survey: Can't Afford Care: Worried About Paying = Worried About Paying: Very Worried,scored: Can't Afford Care: Worried About Paying,0.753
+dx: Nuclear cataract [SO_371.3],dx: Cataract [SO_371],0.818
+survey: How much you agree or disagree that people in your neighborhood generally get along with each other? = Strongly agree,scored: How much you agree or disagree that people in your neighborhood generally get along with each other?,0.839
+survey: Health Advice: Spoken To Podiatrist = Spoken To Podiatrist: Yes,survey: Health Advice: Spoken To Podiatrist = Spoken To Podiatrist: No,-1.0
+dx: Irregular menstrual cycle/bleeding [GU_626.1],dx: Disorders of menstruation and other abnormal bleeding from female genital tract [GU_626],0.881
+dx: Spinal stenosis [MS_715.4],dx: Other non-inflammatory spondylopathy [MS_715],0.756
+survey: How often does a doctor or nurse act as if he or she is afraid of you when you go to a doctor's office or other health care provider? = Never,scored: How often does a doctor or nurse act as if he or she is afraid of you when you go to a doctor's office or other health care provider?,0.991
+survey: How much you agree or disagree that people around here are willing to help their neighbor? = Strongly agree,scored: How much you agree or disagree that people around here are willing to help their neighbor?,0.849
+dx: Alcohol abuse and dependence [MB_280.11],dx: Alcohol use disorders [MB_280.1],0.974
+"survey: It is within a 10-15 minute walk to a transit stop (such as bus, train, trolley, or tram) from my home. Would you say that you... = Strongly disagree","scored: It is within a 10-15 minute walk to a transit stop (such as bus, train, trolley, or tram) from my home. Would you say that you...",0.934
+dx: Rash and other nonspecific skin eruption [DE_679.1],dx: Skin symptoms [DE_679],0.806
+dx: Mononeuritis of upper limb [NS_336.4],dx: Mononeuropathies [NS_336],0.871
+survey: How much you agree or disagree that in your neighborhood people watch out for each other? = Strongly agree,scored: How much you agree or disagree that in your neighborhood people watch out for each other?,0.924
+survey: Can't Afford Care: Delayed Filling Rx To Save Money = Delayed Filling Rx To Save Money: Yes,survey: Can't Afford Care: Delayed Filling Rx To Save Money = Delayed Filling Rx To Save Money: No,-1.0
+dx: Diseases of hard tissues of teeth [GI_502.1],dx: Diseases of teeth and supporting structures [GI_502],0.914
+survey: Health Advice: What Kind Of Place = What Kind Of Place: Doctors Office,scored: Health Advice: What Kind Of Place,-0.881
+dx: Benign neoplasms of the uterus [CA_144.2],dx: Gynecological benign neoplasms [CA_144],0.981
+"survey: In the last month, how often have you been angered because of things that were outside of your control? = Never [sdoh_cpss_9=sdoh_20]","scored: In the last month, how often have you been angered because of things that were outside of your control?",0.736
+dx: Hypertensive heart disease [CV_401.2],dx: Heart failure [CV_424],0.809
+dx: Goiter [EM_200.2],dx: Disorders of thyroid gland [EM_200],0.761
+survey: Overall Health: Ovary Removal History = Ovary Removal History: Yes Both,scored: Overall Health: Ovary Removal History,-0.737
+survey: Overall Health: Outside Travel 6 Month = Outside Travel 6 Month: Yes,survey: Overall Health: Outside Travel 6 Month = Outside Travel 6 Month: No,-0.964
+dx: Vaginitis and vulvovaginitis [GU_614.52],dx: Inflammatory diseases of female pelvic organs [GU_614],0.854
+dx: Cramp and spasm [MS_719.1],dx: Disorders of muscle [MS_719],0.864
+dx: Palpitations [CV_417.1],dx: Abnormalities of heart beat [CV_417],0.71
+dx: Lump or mass in breast [CA_142.1],dx: Lump or mass in breast or nonspecific abnormal breast exam [CA_142],0.938
+survey: Disability: Dressing Bathing = Dressing Bathing: No,scored: Disability: Dressing Bathing,0.993
+dx: Dry eye syndrome [Tear film insufficiency] [SO_363.2],dx: Disorders of lacrimal system [SO_363],0.983
+dx: Leiomyoma of uterus [CA_144.21],dx: Gynecological benign neoplasms [CA_144],0.95
+survey: Health Advice: Spoken To Professional = Spoken To Professional: 6mo Or Less,scored: Health Advice: Spoken To Professional,0.983
+dx: Acquired deformities of toe [MS_709.2],dx: Acquired deformities of fingers and toes [MS_709],0.979
+survey: Can't Afford Care: Specialist = Can't Afford Specialist: Yes,survey: Can't Afford Care: Specialist = Can't Afford Specialist: No,-1.0
+survey: Delayed Medical Care: Nervous = Delayed Care Nervous: Yes,survey: Delayed Medical Care: Nervous = Delayed Care Nervous: No,-1.0
+survey: Insurance: Insurance Accepted = Insurance Accepted: Yes,survey: Insurance: Insurance Accepted = Insurance Accepted: No,-1.0
+survey: Delayed Medical Care: Can't Afford Co-pay = Delayed Care Due to Can't Afford Co-pay: Yes,survey: Delayed Medical Care: Can't Afford Co-pay = Delayed Care Due to Can't Afford Co-pay: No,-1.0
+dx: Carpal tunnel syndrome [NS_336.41],dx: Mononeuropathies [NS_336],0.796
+dx: Hypothyroidism [EM_200.1],dx: Disorders of thyroid gland [EM_200],0.709
+dx: Stimulant abuse or dependance [MB_280.51],dx: Stimulant use disorders [MB_280.5],0.98
+dx: Venous thromboembolism [CV_440.1],dx: Embolism and thrombosis [CV_440],0.858
+survey: Can't Afford Care: Follow-up Care = Can't Afford Follow-up Care: Yes,survey: Can't Afford Care: Follow-up Care = Can't Afford Follow-up Care: No,-1.0
+dx: Gastritis [GI_522.9],dx: Gastrointestinal inflammation [GI_522],0.789
+dx: Presbyopia [SO_387.4],dx: Disorders of refraction and accommodation [SO_387],0.775
+survey: Disability: Dressing Bathing = Dressing Bathing: Yes,scored: Disability: Dressing Bathing,-0.944
+survey: Delayed Medical Care: Time Off Work = Delayed Care Due to Time Off Work: Yes,survey: Delayed Medical Care: Time Off Work = Delayed Care Due to Time Off Work: No,-1.0
+dx: Synovitis and tenosynovitis [MS_721.1],dx: Synoviopathy and bursopathy [MS_721],0.754
+survey: Delayed Medical Care: Deductible Too High = Delayed Care Due to Deductible Too High: Yes,survey: Delayed Medical Care: Deductible Too High = Delayed Care Due to Deductible Too High: No,-1.0
+dx: Diverticula of colon [GI_523.2],dx: Diverticular disease [Bowel diverticulosis] [GI_523],0.974
+dx: Sars-CoV-2* [ID_059.1],dx: Coronavirus [ID_059],0.993
+dx: Contact dermatitis [DE_668.3],dx: Dermatitis [eczema] [DE_668],0.701
+survey: Can't Afford Care: Healthcare Provider = Can't Afford Healthcare Provider: Yes,survey: Can't Afford Care: Healthcare Provider = Can't Afford Healthcare Provider: No,-1.0
+survey: Can't Afford Care: Took Less Med To Save Money = Took Less Med To Save Money: Yes,survey: Can't Afford Care: Took Less Med To Save Money = Took Less Med To Save Money: No,-1.0
+dx: Chronic sinusitis [RE_462.2],dx: Sinusitis [RE_462],0.829
+dx: Paresthesia of skin* [NS_351.3],dx: Disturbances of skin sensation [NS_351],0.745
+survey: How often does a doctor or nurse act as if he or she is afraid of you when you go to a doctor's office or other health care provider? = Rarely,scored: How often does a doctor or nurse act as if he or she is afraid of you when you go to a doctor's office or other health care provider?,-0.762
+dx: Hernia of the abdominal wall [GI_520.1],dx: Hernia [GI_520],0.804
+survey: Can't Afford Care: Skipped Med To Save Money = Skipped Med To Save Money: No,survey: Can't Afford Care: Took Less Med To Save Money = Took Less Med To Save Money: No,0.783
+survey: Can't Afford Care: Skipped Med To Save Money = Skipped Med To Save Money: Yes,survey: Can't Afford Care: Took Less Med To Save Money = Took Less Med To Save Money: No,-0.783
+dx: Stroke [CV_431.1],dx: Stroke and transient cerebral ischemic attacks [CV_431],0.868
+dx: Acute lower respiratory infection [RE_460.2],dx: Bronchitis [RE_469],0.802
+dx: Respiratory failure [RE_479.3],dx: Pulmonary insufficiency and acute respiratory distress syndrome [RE_479],0.851
+dx: Acute sinusitis [RE_462.1],dx: Sinusitis [RE_462],0.819
+survey: Can't Afford Care: Mental Health Counseling = Can't Afford Mental Health Counseling: Yes,survey: Can't Afford Care: Mental Health Counseling = Can't Afford Mental Health Counseling: No,-1.0
+survey: How often do you have someone to prepare your meals if you were unable to do it yourself? = None of the time,survey: How often do you have someone to help you with daily chores if you were sick? = None of the time,0.778
+survey: Disability: Deaf = Deaf: Yes,survey: Disability: Deaf = Deaf: No,-0.932
+dx: Dental caries [GI_502.11],dx: Diseases of teeth and supporting structures [GI_502],0.776
+dx: Hepatovirus [ID_054],dx: Hepatitis [GI_540],0.957
+dx: Viral hepatitits [GI_540.3],dx: Hepatitis [GI_540],0.957
+dx: Acquired deformities of the ankle and foot [MS_710.4],dx: Acquired deformities of limbs [MS_710],0.926
+dx: Patient's noncompliance with medical treatment and regimen [MB_283.4],dx: Other mental and behavioral problems [MB_283],0.828
+dx: Enlargement of lymph nodes [Lymphadenopathy] [BI_177.2],dx: Abnormality of the lymph nodes [BI_177],0.893
+dx: Glaucoma [SO_375.1],dx: Abnormal intraocular pressure [SO_375],0.724
+dx: Cerebral infarction [Ischemic stroke] [CV_431.11],dx: Stroke and transient cerebral ischemic attacks [CV_431],0.826
+dx: Sepsis [ID_092.2],"dx: Bacteremia, Sepsis, and SIRS [ID_092]",0.946
+survey: Can't Afford Care: Alternative Therapies = Alternative Therapies To Save Money: Yes,survey: Can't Afford Care: Alternative Therapies = Alternative Therapies To Save Money: No,-1.0
+dx: Human immunodeficiency virus [ID_057.1],dx: Retrovirus [ID_057],0.999
+dx: Spasm of muscle [MS_719.11],dx: Disorders of muscle [MS_719],0.708
+survey: Health Advice: Spoken To General Doctor = Spoken To General Doctor: Yes,survey: Health Advice: Spoken To General Doctor = Spoken To General Doctor: No,-1.0
+survey: Insurance: Healthcare Coverage = Healthcare Coverage: Worse,scored: Insurance: Healthcare Coverage,0.759
+dx: Dehydration [EM_256.71],dx: Volume depletion [EM_256.7],0.95
+dx: Impacted cerumen [SO_390.4],dx: Disorders of external ear [SO_390],0.88
+dx: Conjunctivitis [SO_367.1],dx: Inflammation of the eye [SO_367],0.809
+dx: Ovarian cyst [GU_619.2],"dx: Noninflammatory disorders of ovary, fallopian tube, and broad ligament [GU_619]",0.976
+dx: Atrial fibrillation [CV_416.21],dx: Atrial fibrillation and flutter [CV_416.2],0.987
+dx: Retinopathy [SO_374.4],dx: Disorders of the retina [SO_374],0.739
+dx: Abnormal weight loss and underweight [EM_230.2],dx: Malnutrition and underweight [EM_230],0.779
+dx: Acute bronchitis [RE_469.1],dx: Bronchitis [RE_469],0.81
+dx: Sensorineural hearing loss [SO_396.2],dx: Hearing impairment [SO_396],0.846
+survey: Health Advice: Spoken To Chiropractor = Spoken To Chiropractor: Yes,survey: Health Advice: Spoken To Chiropractor = Spoken To Chiropractor: No,-1.0
+survey: Do you speak a language other than English at home? = Yes,survey: Do you speak a language other than English at home? = No,-1.0
+dx: Acidosis [EM_256.31],dx: Mixed disorder of acid-base balance [EM_256.3],0.979
+dx: Hallux valgus (Bunion) [MS_709.21],dx: Acquired deformities of fingers and toes [MS_709],0.8
+dx: Solitary pulmonary nodule [RE_495.1],dx: Abnormal findings on diagnostic imaging of lung [RE_495],0.912
+dx: Hepatitis C [ID_054.3],dx: Hepatitis [GI_540],0.874
+dx: Esophagitis [GI_510.2],dx: Diseases of esophagus [GI_510],0.914
+dx: Acute respiratory failure [RE_479.31],dx: Pulmonary insufficiency and acute respiratory distress syndrome [RE_479],0.766
+dx: Bilateral hearing loss [SO_396.8],dx: Hearing impairment [SO_396],0.828
+dx: Gout [MS_703.1],dx: Chrystal arthropathies [MS_703],0.972
+dx: Convulsions [NS_330.3],"dx: Epilepsy, recurrent seizures, convulsions [NS_330]",0.915
+dx: Cannabis abuse or dependance [MB_280.31],dx: Cannabis use disorders [MB_280.3],0.875
+dx: Opioid abuse or dependence [MB_280.21],dx: Opioid use disorders [MB_280.2],0.946
+survey: Health Advice: Spoken To Professional = Spoken To Professional: 6 Mo To 1 Year Ago,scored: Health Advice: Spoken To Professional,-0.728
+survey: Can't Afford Care: Emergency Care = Can't Afford Emergency Care: Yes,survey: Can't Afford Care: Emergency Care = Can't Afford Emergency Care: No,-1.0
+dx: Gallstones [Cholelithiasis] [GI_550.1],dx: Disorders of the gallbladder [GI_550],0.923
+dx: Peripheral vascular disease NOS [includes PAD] [CV_448.9],dx: Peripheral vascular disease [CV_448],0.938
+dx: Candidiasis of vulva and vagina [GU_614.55],dx: Candidiasis [ID_070],0.779
+survey: Health Advice: Place for Health Advice = Place for Health Advice: No,scored: Health Advice: Place for Health Advice,0.782
+dx: Chronic hepatitis [GI_540.1],dx: Hepatitis [GI_540],0.853
+dx: Osteoporosis [MS_726.1],dx: Osteoporosis and low bone density [MS_726],0.969
+dx: Blood in stool [GI_557.2],dx: Gastrointestinal hemorrhage [GI_557],0.725
+dx: Plantar fascial fibromatosis [Plantar fasciitis] [MS_722.1],dx: Fasciopathy [MS_722],0.97
+dx: Muscle weakness (generalized) [SS_807.21],dx: Weakness [SS_807.2],0.755
+dx: Flat foot [pes planus] [MS_710.41],dx: Acquired deformities of limbs [MS_710],0.791
+dx: Mitral valve disorders [CV_413.1],dx: Heart valve disorders [CV_413],0.821
+dx: Pulmonary collapse [Atelectasis] [RE_479.6],dx: Pulmonary insufficiency and acute respiratory distress syndrome [RE_479],0.722
+dx: Hyperparathyroidism [EM_208.2],dx: Disorders of parathyroid gland [EM_208],0.987
+dx: Allergy to other anti-infective agents [SS_840.61],dx: Drug and medical agent allergy [SS_840.6],0.754
+dx: Herpes simplex [ID_052.1],dx: Herpesvirus [ID_052],0.804
+dx: Acute myocardial infarction [CV_404.11],dx: Myocardial infarction [Heart attack] [CV_404.1],0.864
+dx: Cystitis [GU_592.1],dx: Cystitis and urethritis [GU_592],0.947
+survey: Health Advice: What Kind Of Place = What Kind Of Place: Emergency Room,scored: Health Advice: What Kind Of Place,0.895
+dx: Corns and callosities [DE_680.1],dx: Epidermal thickening [DE_680],0.753
+dx: Alopecia [DE_684.1],dx: Diseases of hair and hair follicles [DE_684],0.914
+dx: Hypomagnesemia* [EM_247.42],dx: Disorders of magnesium metabolism [EM_247.4],0.964
+"survey: Within the past 12 months, were you worried whether the food you had bought just didn't last and you didn't have money to get more? = Often true","survey: Within the past 12 months, were you worried whether your food would run out before you got money to buy more? = Often true",0.705
+dx: Suicidal ideations [MB_284.1],dx: Suicide ideation and attempt or self harm [MB_284],0.972
+survey: How often do you have someone to turn to for suggestions about how to deal with a personal problem? = None of the time,survey: How often do you have someone who understands your problems? = None of the time,0.719
+dx: Schizophrenia [MB_287.1],dx: Psychotic disorder [MB_287],0.767
+dx: Chronic hepatitis C [ID_054.31],dx: Hepatitis [GI_540],0.779
+dx: Fatty liver disease (FLD) [GI_542.2],dx: Chronic liver disease [GI_542],0.781
+dx: Otalgia [ear pain] [SO_392.1],dx: Otalgia and effusion of ear [SO_392],0.989
+dx: Non-pressure chronic ulcer [DE_686.2],dx: Chronic ulcer of skin [DE_686],0.94
+dx: Otitis media [SO_391.1],dx: Disorders of the middle ear [SO_391],0.88
+dx: Pulmonary hypertension [CV_406.1],dx: Pulmonary heart disease [CV_406],0.947
+dx: Abnormal involuntary movements [NS_324.3],dx: Extrapyramidal and movement disorders [NS_324],0.952
+dx: Symptomatic menopause [GU_627.2],dx: Menopausal and postmenopausal disorders [GU_627],0.789
+survey: Pregnancy: 1 Pregnancy Status = 1 Pregnancy Status: No,scored: Pregnancy: 1 Pregnancy Status,-0.968
+dx: Thrombocytopenia [BI_169.1],dx: Platelet defects [BI_169],0.994
+survey: Delayed Medical Care: Rural Area = Delayed Care Rural Area: Yes,survey: Delayed Medical Care: Rural Area = Delayed Care Rural Area: No,-1.0
+dx: Abnormal Papanicolaou smear [SS_834.1],dx: Abnormal cytological findings in specimens from genital organs [SS_834],0.91
+dx: Venous insufficiency (chronic) (peripheral) [CV_444.5],dx: Venous insufficiency [CV_444],0.793
+dx: Varicose veins [CV_444.1],dx: Venous insufficiency [CV_444],0.792
+dx: Paroxysmal atrial fibrillation* [CV_416.211],dx: Atrial fibrillation and flutter [CV_416.2],0.772
+dx: Spondylolisthesis [MS_714.6],dx: Deforming dorsopathies [MS_714],0.781
+dx: Acute cystitis [GU_592.11],dx: Cystitis and urethritis [GU_592],0.843
+dx: Hypoxemia [RE_498.1],dx: Asphyxia and hypoxemia [RE_498],0.998
+dx: Rheumatoid arthritis [MS_705.1],dx: Rheumatoid arthritis and other inflammatory polyarthropathies [MS_705],0.912
+dx: Sebaceous cyst [Epidermal cyst] [DE_682.11],dx: Cutaneous cyst [DE_682.1],0.993
+"dx: Malignant neoplasm of the breast, female [CA_105.1]",dx: Malignant neoplasm of the breast [CA_105],0.936
+"survey: In your day-to-day life, how often are you treated with less respect than other people? = Almost everyday","survey: In your day-to-day life, how often are you treated with less courtesy than other people? = Almost everyday",0.714
+dx: Overactive bladder [GU_596.2],dx: Other disorders of bladder [GU_596],0.786
+dx: Hypercalcemia [EM_247.52],dx: Disorders of calcium metabolism [EM_247.5],0.814
+dx: Varicose veins of lower extremities [CV_444.11],dx: Venous insufficiency [CV_444],0.7
+dx: Hereditary neuropathy [GE_972.1],dx: Genetic neuromuscular disease [GE_972],0.969
+dx: Cystic mastopathy [GU_610.1],dx: Benign mammary dysplasias [GU_610],0.904
+dx: Cardiac murmurs [CV_423.1],dx: Abnormal cardiac sounds [CV_423],0.989
+dx: Dysphonia [RE_494.1],dx: Voice disturbance [RE_494],0.958
+survey: Pregnancy: 1 Pregnancy Status = 1 Pregnancy Status: Yes,scored: Pregnancy: 1 Pregnancy Status,0.901
+survey: Health Advice: Spoken To Traditional Healer = Spoken To Traditional Healer: Yes,survey: Health Advice: Spoken To Traditional Healer = Spoken To Traditional Healer: No,-1.0
+dx: Trichomoniasis [ID_084.4],dx: Parasites [ID_084],0.951
+dx: Pancreatitis [GI_554.1],dx: Diseases of the pancreas [GI_554],0.796
+dx: Lupus [MS_700.1],dx: Diffuse diseases of connective tissue [MS_700],0.764
+dx: Fibrosis and cirrhosis of liver [GI_542.1],dx: Chronic nonalcoholic liver disease [GI_542.7],0.825
+survey: Delayed Medical Care: Child Care = Delayed Care Due to Child Care: Yes,survey: Delayed Medical Care: Child Care = Delayed Care Due to Child Care: No,-1.0
+dx: Rheumatic heart disease [CV_400.2],dx: Rheumatic fever and chronic rheumatic heart diseases [CV_400],0.978
+dx: Generalized osteoarthritis [MS_708.11],dx: Osteoarthritis of more than one site [MS_708.1],0.818
+survey: Delayed Medical Care: Elderly Care = Delayed Care Due to Elderly Care: Yes,survey: Delayed Medical Care: Elderly Care = Delayed Care Due to Elderly Care: No,-1.0
+"survey: How often do you feel God's (or a higher power's) love for you, directly or through others? = I do not believe in God (or a higher power)",survey: How often do you desire to be closer to or in union with God (or a higher power)? = I do not believe in God (or a higher power),0.936
+survey: How often do you feel God's (or a higher power's) presence? = I do not believe in God (or a higher power),survey: How often do you desire to be closer to or in union with God (or a higher power)? = I do not believe in God (or a higher power),0.879

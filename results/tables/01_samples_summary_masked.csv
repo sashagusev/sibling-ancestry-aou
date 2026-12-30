@@ -1,0 +1,10 @@
+quantity,value
+"mean EUR share, population sample",0.15247
+"mean AFR share, population sample",0.83054
+"mean IAM share, population sample",0.00928
+"mean EAS share, population sample",0.00771
+"standard deviation of the AFR share, population sample",0.0844
+"share of the population sample with a AFR share inside (0.05, 0.95)",0.95934
+"mean share of the genome identical by descent, sibling pairs",0.5026
+standard deviation of that share,0.03743
+"correlation of the two half-genome AFR shares, siblings",0.9951

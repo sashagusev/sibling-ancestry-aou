@@ -1,0 +1,60 @@
+ancestry,trait,panel,section,label,estimate,se,p_sign_flips,note,reference,difference_from_reference
+AFR,household income (9 brackets),Household income,Estimator,Least squares on sibling differences,3.18211,1.00232,,,True,0.0
+AFR,household income (9 brackets),Household income,Estimator,"Least squares, sign flips of families",3.18211,1.00232,0.0043,"20,000 flips",False,0.0
+AFR,household income (9 brackets),Household income,Estimator,"Least squares, other ancestry shares held fixed",3.37979,1.0752,,"IAM and EAS, the other shares of GCTA's model, as deviations from the sibship's mean",False,0.19768
+AFR,household income (9 brackets),Household income,Estimator,Mixed model (GCTA),3.40182,1.15537,,between-family coefficient -5.41 (1.20); IAM and EAS shares in the model,False,0.21972
+AFR,household income (9 brackets),Household income,Ancestry measure,Corrected for reliability of ancestry,3.26542,1.02856,,reliability 0.97,False,0.08331
+AFR,household income (9 brackets),Household income,Ancestry measure,"ADMIXTURE share, siblings with local ancestry calls",3.5102,1.05789,,,False,0.3281
+AFR,household income (9 brackets),Household income,Ancestry measure,"Sum of local ancestry calls, the same siblings",3.92533,1.06774,,,False,0.74322
+AFR,household income (9 brackets),Household income,Sibships included,Without the full-sibling rule,3.18159,1.00183,,,False,-0.00051
+AFR,household income (9 brackets),Household income,Sibships included,Without the 2% that differ most in ancestry,3.27107,1.25479,,,False,0.08896
+AFR,household income (9 brackets),Household income,Sibships included,Without the 5% that differ most in ancestry,3.10855,1.42304,,,False,-0.07356
+AFR,household income (9 brackets),Household income,Sibships included,Ancestry and income differences winsorised at 2.5%,2.95096,1.02551,0.0093,,False,-0.23115
+AFR,household income (9 brackets),Household income,Sibships included,Without the ancestry filter,3.14225,0.98944,,"in these samples: population -1.25 (0.05), between-family -4.78 (1.06); income in SD of their population sample",False,-0.03985
+AFR,household income (9 brackets),Household income,Subgroups,Men,1.91025,2.42186,,,False,-1.27185
+AFR,household income (9 brackets),Household income,Subgroups,Women,3.6271,1.54956,,,False,0.44499
+AFR,household income (9 brackets),Household income,Subgroups,Born in or after the median year,3.08002,1.55066,,,False,-0.10209
+AFR,household income (9 brackets),Household income,Subgroups,Born before the median year,3.28792,1.6568,,,False,0.10581
+AFR,household income (9 brackets),Household income,Subgroups,Sibships below the median ancestry,3.36239,1.29652,,,False,0.18028
+AFR,household income (9 brackets),Household income,Subgroups,Sibships above the median ancestry,2.75916,1.94301,,,False,-0.42295
+AFR,household income (9 brackets),Household income,Subgroups,Without a partner,3.88487,1.11931,,,False,0.70276
+AFR,household income (9 brackets),Household income,Subgroups,With a partner,2.52186,2.55521,,,False,-0.66025
+AFR,household income (9 brackets),Household income,Subgroups,Sibships of two,3.76273,1.15603,,,False,0.58063
+AFR,household income (9 brackets),Household income,Where siblings live,Same zip-code area as a sibling,1.6841,1.23649,,,False,-1.49801
+AFR,household income (9 brackets),Household income,Where siblings live,Another zip-code area,8.05905,2.15506,,,False,4.87695
+AFR,household income (9 brackets),Household income,Where siblings live,Siblings with the area's measures,3.28233,1.04704,,,False,0.10022
+AFR,household income (9 brackets),Household income,Where siblings live,The area's measures held fixed,3.14986,1.06085,,"zip3 median_income, zip3 deprivation_index, zip3 fraction_assisted_income",False,-0.03225
+AFR,household income (9 brackets),Household income,Income scale,Square root of dollars,3.24357,0.97479,,,False,0.06146
+AFR,household income (9 brackets),Household income,Income scale,Income as normal scores,3.51883,1.15815,,,False,0.33672
+AFR,household income (9 brackets),Household income,Recruitment site,Site held fixed,2.98479,1.00807,,,False,-0.19732
+AFR,household income (9 brackets),Household income,Recruitment site,Siblings at the same site,1.9944,1.66981,,,False,-1.18771
+AFR,household income (9 brackets),Household income,Recruitment site,Without the largest site,2.60797,1.04567,,,False,-0.57414
+AFR,household income (9 brackets),Household income,Recruitment site,Without the second-largest site,3.31069,1.07414,,,False,0.12858
+AFR,household income (9 brackets),Household income,Recruitment site,Without the third-largest site,3.51656,1.0516,,,False,0.33445
+AFR,household income (9 brackets),Household income,Recruitment site,Without the fourth-largest site,3.4128,1.07507,,,False,0.2307
+AFR,household income (9 brackets),Other outcomes,Area median income,All siblings,1.4958,0.54845,,,False,-1.6863
+AFR,household income (9 brackets),Other outcomes,Area median income,Siblings who reported income,1.12569,0.76876,,,False,-2.05642
+AFR,household income (9 brackets),Other outcomes,Area median income,Own income held fixed,1.0276,0.7784,,,False,-2.1545
+AFR,household income (9 brackets),Other outcomes,"Area deprivation, reversed",All siblings,1.52506,0.6346,,,False,-1.65705
+AFR,household income (9 brackets),Other outcomes,"Area deprivation, reversed",Siblings who reported income,1.52422,0.82478,,,False,-1.65789
+AFR,household income (9 brackets),Other outcomes,"Area deprivation, reversed",Own income held fixed,1.37165,0.8303,,,False,-1.81046
+AFR,household income (9 brackets),Other outcomes,"Area share on assisted income, reversed",All siblings,1.4852,0.59673,,,False,-1.69691
+AFR,household income (9 brackets),Other outcomes,"Area share on assisted income, reversed",Siblings who reported income,1.33522,0.69171,,,False,-1.84689
+AFR,household income (9 brackets),Other outcomes,"Area share on assisted income, reversed",Own income held fixed,1.18623,0.71099,,,False,-1.99588
+AFR,household income (9 brackets),Other outcomes,Income at or above,"$10,000",3.52073,1.4299,,,False,0.33862
+AFR,household income (9 brackets),Other outcomes,Income at or above,"$25,000",2.42138,1.13588,,,False,-0.76073
+AFR,household income (9 brackets),Other outcomes,Income at or above,"$35,000",2.12866,1.23642,,,False,-1.05345
+AFR,household income (9 brackets),Other outcomes,Income at or above,"$50,000",2.83937,1.17897,,,False,-0.34274
+AFR,household income (9 brackets),Other outcomes,Income at or above,"$75,000",2.22187,1.28323,,,False,-0.96023
+AFR,household income (9 brackets),Other outcomes,Negative controls: fixed at birth,Year of birth,0.17038,0.36117,,,False,-3.01173
+AFR,household income (9 brackets),Other outcomes,Negative controls: fixed at birth,Female,-0.85495,1.08249,,,False,-4.03706
+AFR,household income (9 brackets),Other outcomes,Negative controls: fixed at birth,Birth order among enrolled siblings,0.97683,1.6704,,in standard deviations of the siblings' birth order,False,-2.20528
+AFR,household income (9 brackets),Other outcomes,Negative controls: fixed at birth,Born in the USA,0.01324,0.26931,,,False,-3.16886
+AFR,household income (9 brackets),Other outcomes,Negative controls: a random number per zip code,Draw 1,-0.77059,0.72841,,,False,-3.95269
+AFR,household income (9 brackets),Other outcomes,Negative controls: a random number per zip code,Draw 2,-1.19438,0.77159,,,False,-4.37649
+AFR,household income (9 brackets),Other outcomes,Negative controls: a random number per zip code,Draw 3,-1.05726,0.64409,,,False,-4.23937
+AFR,household income (9 brackets),Other outcomes,Negative controls: a random number per zip code,Draw 4,-0.2506,0.6123,,,False,-3.43271
+AFR,household income (9 brackets),Other outcomes,Negative controls: a random number per zip code,Draw 5,0.46798,0.75109,,,False,-2.71413
+AFR,household income (9 brackets),Other outcomes,Household make-up,Married or partnered,-0.58084,1.33234,,,False,-3.76295
+AFR,household income (9 brackets),Other outcomes,Household make-up,Other people in the household,1.463,1.27811,,,False,-1.7191
+AFR,household income (9 brackets),Other outcomes,Household make-up,Lives alone,-1.01751,1.28171,,,False,-4.19962
